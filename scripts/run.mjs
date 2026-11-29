@@ -82,7 +82,8 @@ if (kind === 'research') {
       s.journal = s.journal.replace(/\b([a-z])([a-z]*)/g, (w, a, b, i) => (i && /^(of|and|the|in|for|on|at|to)$/.test(w)) ? w : a.toUpperCase() + b).replace(/\s*:.*$/, '');
       const [y, m] = s.pubDate.split('-');
       const monthYear = `${MONTHS[+m - 1]} ${y}`;
-      const dataNote = /not stated/i.test(brief.data_period) ? '' : ` · data ${brief.data_period}`;
+      const yrs = [...new Set((brief.data_period.match(/(19|20)\d{2}/g) || []))];
+      const dataNote = !yrs.length ? '' : ` · data ${yrs.length > 1 ? `${yrs[0]}–${yrs[yrs.length - 1]}` : yrs[0]}`;
       const sourceShort = `${s.firstAuthor} et al., ${s.journal} · ${monthYear}${dataNote}`;
       const file = `images/${today}-research-brief-${no}.png`;
       const r = await renderPng('research', brief, { no, year: y, sourceShort }, path.join(ROOT, file));

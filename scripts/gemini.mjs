@@ -5,7 +5,7 @@ const SCHEMA = {
   type: 'OBJECT',
   properties: {
     relevant: { type: 'BOOLEAN', description: 'true ONLY if the study is about primary health care SERVICES in Pakistan: how services are delivered, used, reached, covered, staffed, financed, measured or improved (e.g. antenatal/postnatal care use, immunization coverage, Lady Health Workers, BHUs/RHCs, facility readiness, nutrition or family planning services/programmes, health information systems). false for studies that only measure how common a disease, condition or risk factor is (e.g. food insecurity, obesity, anaemia prevalence) without a health-service angle, and false for hospital/tertiary care.' },
-    headline_plain: { type: 'STRING', description: 'Max 9 words. The single most striking finding, plain English, no jargon.' },
+    headline_plain: { type: 'STRING', description: 'Max 10 words, plain English. Lead with the health SERVICE / programme / system finding (what the service achieved, missed or revealed), not only how common a condition is.' },
     headline_accent: { type: 'STRING', description: '1-3 consecutive words copied exactly from headline_plain to highlight' },
     topic: { type: 'STRING', description: '2-4 words, e.g. "Immunization · Sindh"' },
     big_value: { type: 'STRING', description: 'The single most important number, exactly as written in the abstract, e.g. "23.8%"' },
