@@ -4,7 +4,7 @@ const MODELS = [process.env.GEMINI_MODEL, 'gemini-3.8-flash', 'gemini-flash-late
 const SCHEMA = {
   type: 'OBJECT',
   properties: {
-    relevant: { type: 'BOOLEAN', description: 'true only if the study is about primary health care, maternal/newborn/child health, nutrition, immunization, family planning, community health workers or health information systems IN PAKISTAN' },
+    relevant: { type: 'BOOLEAN', description: 'true ONLY if the study is about primary health care SERVICES in Pakistan: how services are delivered, used, reached, covered, staffed, financed, measured or improved (e.g. antenatal/postnatal care use, immunization coverage, Lady Health Workers, BHUs/RHCs, facility readiness, nutrition or family planning services/programmes, health information systems). false for studies that only measure how common a disease, condition or risk factor is (e.g. food insecurity, obesity, anaemia prevalence) without a health-service angle, and false for hospital/tertiary care.' },
     headline_plain: { type: 'STRING', description: 'Max 9 words. The single most striking finding, plain English, no jargon.' },
     headline_accent: { type: 'STRING', description: '1-3 consecutive words copied exactly from headline_plain to highlight' },
     topic: { type: 'STRING', description: '2-4 words, e.g. "Immunization · Sindh"' },
@@ -162,7 +162,7 @@ Check the DRAFT against the ABSTRACT and fail it (pass=false) if ANY of these is
 6. The limitation is missing, wrong or trivial.
 7. Any spelling, grammar or awkward English that a professional would notice.
 8. The data are old (collected more than 5 years before publication) and this is not made clear.
-9. The study is not really about primary health care in Pakistan.
+9. The study is not about primary health care SERVICES in Pakistan (delivery, use, coverage, workforce, quality, programmes or information systems). A study that only measures how common a condition or risk factor is, or a hospital/tertiary-care study, must FAIL.
 10. Image facts are trivial demographics (mean age, % female) instead of findings, or the bar chart mixes different measures (e.g. a service-coverage % next to an internet-use %), or any label uses statistical jargon a health manager would not understand.
 
 ABSTRACT (title: ${study.title}; journal: ${study.journal}; published ${study.pubDate}):
