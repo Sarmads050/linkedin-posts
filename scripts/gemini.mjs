@@ -9,12 +9,12 @@ const SCHEMA = {
     headline_accent: { type: 'STRING', description: '1-3 consecutive words copied exactly from headline_plain to highlight' },
     topic: { type: 'STRING', description: '2-4 words, e.g. "Immunization · Sindh"' },
     big_value: { type: 'STRING', description: 'The single most important number, exactly as written in the abstract, e.g. "23.8%"' },
-    big_label: { type: 'STRING', description: 'Max 14 plain words saying who/what/where this number is about, understandable without reading the study (no jargon like "standardized prevalence" or "aPR")' },
+    big_label: { type: 'STRING', description: 'Max 14 plain words that say WHAT the number measures and for WHOM/WHERE (must include the outcome, e.g. "of households of surveyed adolescents were severely food insecure, Lodhran"), understandable without reading the study (no jargon like "standardized prevalence" or "aPR")' },
     bars: {
-      type: 'ARRAY', description: '2-5 percentages (0-100) that all measure THE SAME outcome for different groups, so the bars can be compared fairly (e.g. ANC 4+ among group A vs group B). Labels must name the group plainly. Empty if the abstract has no such comparable set.',
+      type: 'ARRAY', description: '2-5 key percentages (0-100) from the results that belong together: EITHER the same outcome across groups (e.g. 4+ antenatal visits: poorest vs richest) OR several outcomes in the same group (e.g. % thin, % stunted, % overweight among the same adolescents). Never mix in sample characteristics. Labels name the outcome/group in plain words.',
       items: { type: 'OBJECT', properties: { label: { type: 'STRING', description: 'max 6 words' }, sub: { type: 'STRING', description: 'max 6 words context' }, value: { type: 'NUMBER' } }, required: ['label', 'value'] },
     },
-    facts: { type: 'ARRAY', description: '0-3 other short facts with a number', items: { type: 'OBJECT', properties: { value: { type: 'STRING' }, label: { type: 'STRING', description: 'max 8 words' } }, required: ['value', 'label'] } },
+    facts: { type: 'ARRAY', description: '0-3 other RESULTS with a number (not demographics like mean age or % female). Sample size is allowed as one fact.', items: { type: 'OBJECT', properties: { value: { type: 'STRING' }, label: { type: 'STRING', description: 'max 8 words' } }, required: ['value', 'label'] } },
     data_period: { type: 'STRING', description: 'When the data were collected, exactly as stated in the abstract (e.g. "2024-25"). "not stated" if the abstract does not say.' },
     scope: { type: 'STRING', description: 'Where the study was done, exactly as in the abstract, e.g. "4 provinces of Pakistan" or "2 districts of Sindh". Never widen it.' },
     design: { type: 'STRING', description: 'One line: study design, sample size and setting, e.g. "Cross-sectional survey of 2,400 women in 3 districts of Sindh"' },
@@ -163,7 +163,7 @@ Check the DRAFT against the ABSTRACT and fail it (pass=false) if ANY of these is
 7. Any spelling, grammar or awkward English that a professional would notice.
 8. The data are old (collected more than 5 years before publication) and this is not made clear.
 9. The study is not really about primary health care in Pakistan.
-10. The bar chart mixes different measures (e.g. a service-coverage % next to an internet-use %), or any label uses statistical jargon a health manager would not understand.
+10. Image facts are trivial demographics (mean age, % female) instead of findings, or the bar chart mixes different measures (e.g. a service-coverage % next to an internet-use %), or any label uses statistical jargon a health manager would not understand.
 
 ABSTRACT (title: ${study.title}; journal: ${study.journal}; published ${study.pubDate}):
 ${study.abstract}

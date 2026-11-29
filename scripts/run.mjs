@@ -78,6 +78,8 @@ if (kind === 'research') {
       catch (e) { log('review error:', e.message); continue; }
       if (!review.pass) { log('fact-check failed:', review.issues.join(' | ')); continue; }
       const no = pad2(state.research_no + 1);
+      // journal names from PubMed are often lower case: "Public health challenges" -> "Public Health Challenges"
+      s.journal = s.journal.replace(/\b([a-z])([a-z]*)/g, (w, a, b, i) => (i && /^(of|and|the|in|for|on|at|to)$/.test(w)) ? w : a.toUpperCase() + b).replace(/\s*:.*$/, '');
       const [y, m] = s.pubDate.split('-');
       const monthYear = `${MONTHS[+m - 1]} ${y}`;
       const dataNote = /not stated/i.test(brief.data_period) ? '' : ` · data ${brief.data_period}`;

@@ -39,7 +39,9 @@ function researchHtml(b, meta) {
       ${bars.map(x => `<div class="r"><div class="n"><b>${esc(x.label)}</b>${x.sub ? `<span>${esc(x.sub)}</span>` : ''}</div>
         <div class="bw"><i style="width:${Math.max(1.5, x.value)}%"></i></div><em>${esc(x.value)}%</em></div>`).join('')}
     </div>` : '';
+  const sparse = bars.length < 2; // fewer elements: give them more room so the card is not half empty
   return `<!doctype html><meta charset="utf-8">${BASE}<style>
+  ${sparse ? `.c{justify-content:flex-start} .hero{margin-top:56px!important;padding:46px 44px!important} .hero p{font-size:33px!important} .facts{margin-top:48px!important} .f b{font-size:52px!important} .f span{font-size:24px!important} .design{margin-top:40px!important;font-size:22px!important} .keep{margin-top:36px!important} .hand{font-size:40px!important} .take{margin-top:40px!important;font-size:28px!important}` : ''}
   .hero{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;padding:30px 36px}
   .big{font-family:'Bricolage Grotesque';font-weight:800;font-size:${b.big_value.length > 6 ? 104 : 136}px;line-height:.9;color:var(--red);letter-spacing:-3px;white-space:nowrap}
   .hero p{font-size:28px;line-height:1.3;font-weight:500}
