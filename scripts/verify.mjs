@@ -21,6 +21,10 @@ export function verifyBrief(brief, abstract) {
   if (!brief.relevant) problems.push('not relevant to Pakistan primary health care');
   if (!brief.headline_plain.includes(brief.headline_accent)) problems.push('accent not in headline');
   if ((brief.bars || []).some(b => !(b.value >= 0 && b.value <= 100))) problems.push('bar value outside 0-100');
+  // the image must be readable by non-statisticians
+  const JARGON = /\b(aPR|aOR|OR|RR|aRR|CI|prevalence ratio|odds ratio|standardi[sz]ed prevalence|p ?[<=]|PNC|ANC)\b/;
+  const imageText = [brief.big_label, ...(brief.bars || []).flatMap(b => [b.label, b.sub]), ...(brief.facts || []).map(f => f.label)].join(' | ');
+  if (JARGON.test(imageText)) problems.push(`image uses jargon (${imageText.match(JARGON)[0]}); use plain words like "antenatal care" and drop ratios`);
   const words = brief.caption.split(/\s+/).length;
   if (words < 80 || words > 260) problems.push(`caption length ${words} words`);
   return { ok: problems.length === 0, problems };

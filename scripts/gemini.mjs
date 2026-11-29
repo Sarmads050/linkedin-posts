@@ -8,10 +8,10 @@ const SCHEMA = {
     headline_plain: { type: 'STRING', description: 'Max 9 words. The single most striking finding, plain English, no jargon.' },
     headline_accent: { type: 'STRING', description: '1-3 consecutive words copied exactly from headline_plain to highlight' },
     topic: { type: 'STRING', description: '2-4 words, e.g. "Immunization · Sindh"' },
-    big_value: { type: 'STRING', description: 'The key number exactly as written in the abstract, e.g. "23.8%" or "1,252"' },
-    big_label: { type: 'STRING', description: 'Max 14 words explaining big_value' },
+    big_value: { type: 'STRING', description: 'The single most important number, exactly as written in the abstract, e.g. "23.8%"' },
+    big_label: { type: 'STRING', description: 'Max 14 plain words saying who/what/where this number is about, understandable without reading the study (no jargon like "standardized prevalence" or "aPR")' },
     bars: {
-      type: 'ARRAY', description: '2-5 key percentage findings from the abstract (0-100). Empty if fewer than 2 percentages.',
+      type: 'ARRAY', description: '2-5 percentages (0-100) that all measure THE SAME outcome for different groups, so the bars can be compared fairly (e.g. ANC 4+ among group A vs group B). Labels must name the group plainly. Empty if the abstract has no such comparable set.',
       items: { type: 'OBJECT', properties: { label: { type: 'STRING', description: 'max 6 words' }, sub: { type: 'STRING', description: 'max 6 words context' }, value: { type: 'NUMBER' } }, required: ['label', 'value'] },
     },
     facts: { type: 'ARRAY', description: '0-3 other short facts with a number', items: { type: 'OBJECT', properties: { value: { type: 'STRING' }, label: { type: 'STRING', description: 'max 8 words' } }, required: ['value', 'label'] } },
@@ -20,7 +20,7 @@ const SCHEMA = {
     design: { type: 'STRING', description: 'One line: study design, sample size and setting, e.g. "Cross-sectional survey of 2,400 women in 3 districts of Sindh"' },
     limitation: { type: 'STRING', description: 'One honest limitation in max 25 words' },
     why: { type: 'STRING', description: 'Why it matters for primary health care in Pakistan, max 25 words' },
-    caption: { type: 'STRING', description: 'LinkedIn caption 120-200 words: first line = striking finding; what was studied; 3-5 key findings as lines starting with "– "; one line starting "Worth keeping in mind:" with the limitation; why it matters for primary health care; end with ONE genuine question for people in the field. No hashtags, no source line, no links, max 1 emoji.' },
+    caption: { type: 'STRING', description: 'LinkedIn caption 120-200 words in plain professional English, using \\n line breaks: first line = the striking finding in plain words; blank line; 1-2 sentences on what was studied, by whom and where; blank line; 3-5 key findings, each on its own line starting with "– " and written so a non-statistician understands; blank line; a line starting "Worth keeping in mind:" with the limitation; blank line; why it matters for primary health care in Pakistan; blank line; ONE genuine question for people in the field. No hashtags, no source line, no links, no emoji, no "Question:" label, avoid jargon like aPR unless explained.' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' }, description: '4-5 hashtags without #' },
     alt: { type: 'STRING', description: 'Alt text describing the infographic numbers' },
   },
@@ -36,6 +36,7 @@ Rules:
 - Attach every number to exactly the group, outcome and place it belongs to in the abstract. Do not mix groups.
 - Never widen the scope: a study in 2 districts is not "Pakistan"; say where it was done.
 - Use "associated with" for observational studies. Use "reduced/caused" only for randomised trials.
+- In the image fields (big_label, bars, facts) use plain words only: no aPR, OR, CI, "prevalence ratio", "standardized", ANC or PNC abbreviations. Facts must be easy counts or percentages (e.g. sample size), not ratios.
 - Professional British/International English, no spelling or grammar mistakes, no hype words like "shocking" or "game-changer".
 - If the study is not mainly about Pakistan or not related to primary health care, set relevant=false.`;
 
@@ -162,6 +163,7 @@ Check the DRAFT against the ABSTRACT and fail it (pass=false) if ANY of these is
 7. Any spelling, grammar or awkward English that a professional would notice.
 8. The data are old (collected more than 5 years before publication) and this is not made clear.
 9. The study is not really about primary health care in Pakistan.
+10. The bar chart mixes different measures (e.g. a service-coverage % next to an internet-use %), or any label uses statistical jargon a health manager would not understand.
 
 ABSTRACT (title: ${study.title}; journal: ${study.journal}; published ${study.pubDate}):
 ${study.abstract}

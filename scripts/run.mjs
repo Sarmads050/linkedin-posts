@@ -28,6 +28,17 @@ if (!process.env.FORCE) {
 let kind = process.env.KIND || ([1, 3, 5].includes(dow) ? 'research' : 'tip');
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const pad2 = n => String(n).padStart(2, '0');
+// Make captions readable on LinkedIn even if the model returns one long paragraph.
+const tidyCaption = c => String(c)
+  .replace(/\p{Extended_Pictographic}/gu, '')
+  .replace(/^([^\n]*?[.!?])[ \t]+(?=\S)/, '$1\n\n')
+  .replace(/\s+–\s+/g, '\n– ')
+  .replace(/([^\n])\n– /, '$1\n\n– ')
+  .replace(/\s*(Worth keeping in mind:)/g, '\n\n$1')
+  .replace(/\s*Question:\s*/g, '\n\n')
+  .replace(/([.!?])\s+([^\n.!?]*\?)\s*$/s, '$1\n\n$2')
+  .replace(/\n– ([^\n]*)\n(?!– )(?!\n)/g, '\n– $1\n\n')
+  .replace(/\n{3,}/g, '\n\n').trim();
 
 let post = null;
 
@@ -77,7 +88,7 @@ if (kind === 'research') {
       const tags = brief.hashtags.slice(0, 5).map(h => '#' + h.replace(/^#/, '').replace(/\s+/g, '')).join(' ');
       post = {
         kind, no, file, alt: brief.alt,
-        text: `${brief.caption.trim()}\n\nSource: ${s.firstAuthor} et al., ${s.journal} (${monthYear})${s.doi ? ` · doi:${s.doi}` : ''}\n\n${tags}`,
+        text: `${tidyCaption(brief.caption)}\n\nSource: ${s.firstAuthor} et al., ${s.journal} (${monthYear})${s.doi ? ` · doi:${s.doi}` : ''}\n\n${tags}`,
         brief, logTopic: brief.headline_plain, logSource: `${sourceShort}${s.pmid ? ` (PMID ${s.pmid})` : ''}`, usedId: s.id,
       };
       break;
