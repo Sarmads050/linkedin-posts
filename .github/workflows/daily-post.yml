@@ -2,8 +2,8 @@ name: LinkedIn daily post
 
 on:
   schedule:
-    # 03:30 UTC = 08:30 Pakistan time, Monday to Saturday (GitHub may start it a little late)
-    - cron: '30 3 * * 1-6'
+    # 03:47 UTC = 08:47 Pakistan time, Monday to Saturday (GitHub may start it a little late)
+    - cron: '47 3 * * 1-6'
   workflow_dispatch:
     inputs:
       dry_run:
