@@ -2,8 +2,12 @@ name: LinkedIn daily post
 
 on:
   schedule:
-    # 03:47 UTC = 08:47 Pakistan time, Monday to Saturday (GitHub may start it a little late)
+    # Pakistan time 08:47, 10:17 and 11:47, Monday to Saturday.
+    # GitHub sometimes skips a scheduled run; the later ones are backups.
+    # The script posts only once per day, so extra runs just stop with "Already posted today".
     - cron: '47 3 * * 1-6'
+    - cron: '17 5 * * 1-6'
+    - cron: '47 6 * * 1-6'
   workflow_dispatch:
     inputs:
       dry_run:
