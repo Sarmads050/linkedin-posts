@@ -10,3 +10,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-11-28 | Data Tip | 02 | Four report quality checks: completeness, timeliness, consistency, accuracy | — | images/2026-11-28-data-tip-02.png |
 | 2026-12-08 | Data Tip | 03 | A dashboard nobody opens is just a report with colours. | — | images/2026-12-08-data-tip-03.png |
 | 2026-12-09 | Research Brief | 03 | Digital registry screened over eight thousand children in Karachi clinics | Habib et al., BMC Digital Health · Oct 2026 · data 2024 (PMID 42840279) | images/2026-12-09-research-brief-03.png |
+| 2026-12-11 | Research Brief | 04 | AI targeting boosts TB detection in community screening camps | Mahfooz et al., The Lancet. Global Health · Nov 2026 · data 2023–2024 (PMID 43020100) | images/2026-12-11-research-brief-04.png |
