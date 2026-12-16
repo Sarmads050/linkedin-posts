@@ -13,3 +13,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-12-11 | Research Brief | 04 | AI targeting boosts TB detection in community screening camps | Mahfooz et al., The Lancet. Global Health · Nov 2026 · data 2023–2024 (PMID 43020100) | images/2026-12-11-research-brief-04.png |
 | 2026-12-12 | Data Tip | 04 | Write the CEO report for a reader with two minutes. | — | images/2026-12-12-data-tip-04.png |
 | 2026-12-15 | Data Tip | 05 | Data quality is a people skill before it is a technical one. | — | images/2026-12-15-data-tip-05.png |
+| 2026-12-16 | Research Brief | 05 | Digital disconnection is linked to lower antenatal care in Pakistan | Shah et al., Frontiers in Reproductive Health · Oct 2026 · data 2024 (PMID 42921251) | images/2026-12-16-research-brief-05.png |
