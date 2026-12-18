@@ -14,3 +14,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-12-12 | Data Tip | 04 | Write the CEO report for a reader with two minutes. | — | images/2026-12-12-data-tip-04.png |
 | 2026-12-15 | Data Tip | 05 | Data quality is a people skill before it is a technical one. | — | images/2026-12-15-data-tip-05.png |
 | 2026-12-16 | Research Brief | 05 | Digital disconnection is linked to lower antenatal care in Pakistan | Shah et al., Frontiers in Reproductive Health · Oct 2026 · data 2024 (PMID 42921251) | images/2026-12-16-research-brief-05.png |
+| 2026-12-18 | Research Brief | 06 | Rural health centre’s WASH readiness jumped to 86.9% | Ashraf et al., Journal of Infection Prevention · Nov 2026 (PMID 42991367) | images/2026-12-18-research-brief-06.png |
