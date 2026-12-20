@@ -73,19 +73,21 @@ function researchHtml(b, meta) {
 
 function tipHtml(t, meta) {
   const pts = t.points.slice(0, 4);
+  const cmp = meta.compact || 0;
   return `<!doctype html><meta charset="utf-8">${BASE}<style>
   .pts{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:18px;flex:1;max-height:700px}
   .p{padding:28px 30px;display:flex;flex-direction:column;gap:14px}
   .p .h{display:flex;align-items:center;gap:14px}
   .p .num{flex:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:var(--paper);font-family:'Bricolage Grotesque';font-weight:800;font-size:24px;display:flex;align-items:center;justify-content:center}
-  .p b{font-family:'Bricolage Grotesque';font-size:33px;line-height:1.1}
-  .p span{font-size:28px;color:var(--muted);line-height:1.38}
+  .p b{font-family:'Bricolage Grotesque';font-size:${33 - cmp * 3}px;line-height:1.1}
+  .p span{font-size:${28 - cmp * 3}px;color:var(--muted);line-height:1.35}
+  .p{padding:${28 - cmp * 4}px ${30 - cmp * 4}px!important}
 
   .sticky{align-self:flex-end;margin-top:34px;margin-right:16px}
   </style>
   <div class="c">
     <div class="top"><div class="chip" style="background:var(--ink)">Data Tip #${meta.no}</div><div class="topic">${esc(t.topic)}</div></div>
-    <h1 style="font-size:${t.headline.length > 50 ? 64 : 72}px">${accent(t.headline, t.accent)}</h1>
+    <h1 style="font-size:${(t.headline.length > 50 ? 64 : 72) - cmp * 6}px">${accent(t.headline, t.accent)}</h1>
     <div class="pts">${pts.map((p, i) => `<div class="card p"><div class="h"><div class="num">${i + 1}</div><b>${esc(p.title)}</b></div><span>${esc(p.text)}</span></div>`).join('')}</div>
     <div class="sticky">${esc(t.sticky)}</div>
     <div class="foot tipfoot"><span>${esc(t.pointer || 'Practical tip for MIS & reporting teams')}</span><span><b>Sarmad Ali</b> · MIS & Data</span></div>
@@ -94,7 +96,7 @@ function tipHtml(t, meta) {
 
 export async function renderPng(kind, content, meta, outPath) {
   // research layouts shrink step by step until everything fits
-  for (let compact = 0; compact <= (kind === 'research' ? 2 : 0); compact++) {
+  for (let compact = 0; compact <= 2; compact++) {
     const r = await renderOnce(kind, content, { ...meta, compact }, outPath);
     if (!r.overflow) return { ...r, compact };
   }

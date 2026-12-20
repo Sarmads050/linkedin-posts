@@ -1,5 +1,6 @@
 // Daily LinkedIn autopilot. Runs in GitHub Actions; no Claude involved.
-// Env: GEMINI_API_KEY, BUFFER_API_KEY, BUFFER_CHANNEL_ID, DRY_RUN=1 (no push/post), KIND=research|tip (override), FORCE=1 (ignore day checks)
+// Env: GEMINI_API_KEY, GROQ_API_KEY, BUFFER_API_KEY, BUFFER_CHANNEL_ID, DRY_RUN=1 (no push/post), KIND=research|tip (override), FORCE=1 (make today's post now)
+// Each run prepares the next missing posting day and schedules it in Buffer for 09:45 PKT.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -21,11 +22,22 @@ const today = `${pk.getFullYear()}-${String(pk.getMonth() + 1).padStart(2, '0')}
 const dow = pk.getDay(); // 0 Sun
 const state = JSON.parse(fs.readFileSync(STATE, 'utf8'));
 
-if (!process.env.FORCE) {
-  if (dow === 0) { log('Sunday: no post.'); process.exit(0); }
-  if (state.last_post_date === today) { log('Already posted today.'); process.exit(0); }
+// Posts are prepared ahead and scheduled in Buffer for 09:45 Pakistan time, so it does not matter
+// when GitHub actually starts this run (its schedule is often hours late).
+const POST_TIME = '09:45';
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
+const minutesNow = pk.getHours() * 60 + pk.getMinutes();
+const targets = [];
+if (process.env.FORCE) targets.push(pk);
+else {
+  if (dow !== 0 && minutesNow < 9 * 60 + 30) targets.push(pk);           // early enough to still post today
+  let next = addDays(pk, 1); if (next.getDay() === 0) next = addDays(next, 1); // tomorrow, skipping Sunday
+  targets.push(next);
 }
-let kind = process.env.KIND || ([1, 3, 5].includes(dow) ? 'research' : 'tip');
+const todo = targets.filter(d => process.env.FORCE || ymd(d) > (state.last_post_date || ''));
+if (!todo.length) { log(`Nothing to do: posts are prepared up to ${state.last_post_date}.`); process.exit(0); }
+
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const pad2 = n => String(n).padStart(2, '0');
 // Make captions readable on LinkedIn even if the model returns one long paragraph.
@@ -40,6 +52,11 @@ const tidyCaption = c => String(c)
   .replace(/\n– ([^\n]*)\n(?!– )(?!\n)/g, '\n– $1\n\n')
   .replace(/\n{3,}/g, '\n\n').trim();
 
+async function makeOne(target) {
+const today = ymd(target);
+const dow = target.getDay();
+let kind = process.env.KIND || ([1, 3, 5].includes(dow) ? 'research' : 'tip');
+log(`preparing ${kind} for ${today}`);
 let post = null;
 
 if (kind === 'research') {
@@ -102,12 +119,16 @@ if (kind === 'research') {
 
 if (kind === 'tip') {
   const tips = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tips.json'), 'utf8'));
-  const t = tips[state.tip_index];
-  if (!t) { console.error('Tip bank is empty. Add tips to data/tips.json.'); process.exit(1); }
   const no = pad2(state.tip_no + 1);
   const file = `images/${today}-data-tip-${no}.png`;
-  const r = await renderPng('tip', t, { no }, path.join(ROOT, file));
-  if (r.overflow) { console.error('Tip layout overflow, check data/tips.json entry', state.tip_index); process.exit(1); }
+  let t;
+  for (;;) { // a tip that does not fit even in compact mode is skipped, never blocks the day
+    t = tips[state.tip_index];
+    if (!t) { console.error('Tip bank is empty. Add tips to data/tips.json.'); process.exit(1); }
+    const r = await renderPng('tip', t, { no }, path.join(ROOT, file));
+    if (!r.overflow) break;
+    log('tip', state.tip_index, 'does not fit, skipping it'); state.tip_index += 1;
+  }
   post = {
     kind, no, file, alt: t.alt,
     text: `${t.caption.trim()}\n\n${t.hashtags.map(h => '#' + h).join(' ')}`,
@@ -120,7 +141,7 @@ if (DRY) {
   if (post.brief) log('BRIEF_JSON ' + JSON.stringify({ brief: post.brief, source: post.logSource }));
   try { log('Buffer key OK, organizations:', (await checkKey(process.env.BUFFER_API_KEY)).join(', ')); }
   catch (e) { log('Buffer key PROBLEM:', e.message); }
-  log('DRY_RUN: image at', post.file, '(not pushed, not posted)'); process.exit(0);
+  log('DRY_RUN: image at', post.file, '(not pushed, not posted)'); return;
 }
 
 // 1) publish image to GitHub so Buffer can fetch it
@@ -138,8 +159,10 @@ for (let i = 0; i < 12; i++) {
 }
 
 // 2) post to LinkedIn through Buffer
-const res = await publish({ apiKey: process.env.BUFFER_API_KEY, channelId: process.env.BUFFER_CHANNEL_ID, text: post.text, imageUrl: url, altText: post.alt });
-log('Buffer post created', res.id);
+const due = new Date(`${today}T${POST_TIME}:00+05:00`);
+const dueAt = due.getTime() > Date.now() + 10 * 60000 ? due.toISOString() : null; // too late for 09:45: publish now
+const res = await publish({ apiKey: process.env.BUFFER_API_KEY, channelId: process.env.BUFFER_CHANNEL_ID, text: post.text, imageUrl: url, altText: post.alt, dueAt });
+log(dueAt ? `Buffer post scheduled for ${today} ${POST_TIME} PKT` : 'Buffer post published now', res.id);
 
 // 3) record it
 if (post.kind === 'research') { state.research_no += 1; state.used_research.push(post.usedId); }
@@ -150,4 +173,7 @@ fs.appendFileSync(LOG, `| ${today} | ${post.kind === 'research' ? 'Research Brie
 sh('git add data/state.json posts-log.md');
 sh(`git commit -m "Log ${post.kind} #${post.no} (autopilot)"`);
 sh('git push');
-log('done');
+}
+
+for (const d of todo) await makeOne(d);
+log('all done');

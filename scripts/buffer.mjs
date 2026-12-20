@@ -1,7 +1,7 @@
 // Publishes to LinkedIn through the Buffer GraphQL API (personal API key).
 const ENDPOINT = 'https://api.buffer.com';
 
-export async function publish({ apiKey, channelId, text, imageUrl, altText }) {
+export async function publish({ apiKey, channelId, text, imageUrl, altText, dueAt = null }) {
   const query = `mutation CreatePost($input: CreatePostInput!) {
     createPost(input: $input) {
       ... on PostActionSuccess { post { id dueAt } }
@@ -9,7 +9,7 @@ export async function publish({ apiKey, channelId, text, imageUrl, altText }) {
     }
   }`;
   const input = {
-    text, channelId, schedulingType: 'automatic', mode: 'shareNow',
+    text, channelId, schedulingType: 'automatic', ...(dueAt ? { mode: 'customScheduled', dueAt } : { mode: 'shareNow' }),
     assets: [{ image: { url: imageUrl, metadata: { altText } } }],
   };
   const res = await fetch(ENDPOINT, {
