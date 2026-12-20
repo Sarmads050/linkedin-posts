@@ -2,12 +2,9 @@ name: LinkedIn daily post
 
 on:
   schedule:
-    # Pakistan time 08:47, 10:17 and 11:47, Monday to Saturday.
-    # GitHub sometimes skips a scheduled run; the later ones are backups.
-    # The script posts only once per day, so extra runs just stop with "Already posted today".
-    - cron: '47 3 * * 1-6'
-    - cron: '17 5 * * 1-6'
-    - cron: '47 6 * * 1-6'
+    # Four tries a day, every day. Each run prepares the NEXT posting day and schedules it in
+    # Buffer for 09:45 Pakistan time, so late GitHub starts don't matter. Sunday runs prepare Monday.
+    - cron: '17 1,7,13,19 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -20,7 +17,7 @@ on:
         options: [auto, research, tip]
         default: auto
       force:
-        description: 'Ignore the Sunday / already-posted-today checks'
+        description: "Make today's post now (ignores the schedule checks)"
         type: boolean
         default: false
 
