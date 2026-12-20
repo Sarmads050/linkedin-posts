@@ -16,8 +16,13 @@ export async function findCandidates({ fromDate = '2026-01-01', used = [], max =
   let cursor = '*';
   for (let page = 0; page < 4 && cursor; page++) {
     const url = `${EPMC}?${new URLSearchParams({ query, format: 'json', pageSize: '100', resultType: 'core', sort: 'FIRST_PDATE_D desc', cursorMark: cursor })}`;
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`Europe PMC ${res.status}`);
+    let res;
+    for (let attempt = 0; attempt < 4; attempt++) { // Europe PMC is sometimes briefly unavailable (503)
+      if (attempt) await new Promise(r => setTimeout(r, 30000 * attempt));
+      try { res = await fetch(url); } catch { res = null; }
+      if (res && res.ok) break;
+    }
+    if (!res || !res.ok) throw new Error(`Europe PMC ${res ? res.status : 'unreachable'}`);
     const d = await res.json();
     results.push(...(d.resultList?.result || []));
     cursor = d.nextCursorMark && d.nextCursorMark !== cursor && (d.resultList?.result || []).length === 100 ? d.nextCursorMark : '';
