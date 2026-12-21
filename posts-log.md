@@ -17,3 +17,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-12-18 | Research Brief | 06 | Rural health centre’s WASH readiness jumped to 86.9% | Ashraf et al., Journal of Infection Prevention · Nov 2026 (PMID 42991367) | images/2026-12-18-research-brief-06.png |
 | 2026-12-21 | Data Tip | 06 | Totals tell you how you're doing. Deviations tell you where to look. | — | images/2026-12-21-data-tip-06.png |
 | 2026-12-22 | Data Tip | 07 | Stop copy-pasting district sheets. Combine them once. | — | images/2026-12-22-data-tip-07.png |
+| 2026-12-23 | Research Brief | 07 | Nearly three in ten eligible measles cases were completely unvaccinated | Saleem et al., Vaccine · Dec 2026 · data 2022–2026 (PMID 43180573) | images/2026-12-23-research-brief-07.png |
