@@ -19,3 +19,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-12-22 | Data Tip | 07 | Stop copy-pasting district sheets. Combine them once. | — | images/2026-12-22-data-tip-07.png |
 | 2026-12-23 | Research Brief | 07 | Nearly three in ten eligible measles cases were completely unvaccinated | Saleem et al., Vaccine · Dec 2026 · data 2022–2026 (PMID 43180573) | images/2026-12-23-research-brief-07.png |
 | 2026-12-24 | Data Tip | 08 | Learning DHIS2 is one of the best investments for health MIS staff. | — | images/2026-12-24-data-tip-08.png |
+| 2026-12-25 | Data Tip | 09 | If two people can't find last month's file, you don't have a system. | — | images/2026-12-25-data-tip-09.png |
