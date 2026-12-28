@@ -23,3 +23,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-12-26 | Data Tip | 10 | Every indicator needs a definition sheet before it needs a chart. | — | images/2026-12-26-data-tip-10.png |
 | 2026-12-28 | Research Brief | 08 | Routine immunisation coverage rebounded in Khyber Pakhtunkhwa | Ullah et al., Vaccines · Dec 2026 · data 2020–2023 (PMID 43239578) | images/2026-12-28-research-brief-08.png |
 | 2026-12-29 | Data Tip | 11 | XLOOKUP removes most of the headaches of VLOOKUP. | — | images/2026-12-29-data-tip-11.png |
+| 2026-12-30 | Data Tip | 12 | Choose the chart for the question, not for the looks. | — | images/2026-12-30-data-tip-12.png |
