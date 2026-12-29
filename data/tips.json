@@ -364,7 +364,45 @@
       "HealthMIS",
       "Pakistan"
     ],
-    "alt": "Data Tip: Patient registers at a BHU deserve the same privacy as the patient. Share codes not names, lock shared sheets, no register photos, remove what you don't need."
+    "alt": "Data Tip: Patient registers at a BHU deserve the same privacy as the patient. Share codes not names, lock shared sheets, no register photos, remove what you don't need.",
+    "visual": {
+      "type": "sheet",
+      "caption": "What leaves the facility: totals, not identities",
+      "file": "BHU_monthly_upload.xlsx",
+      "cols": [
+        "Facility code",
+        "Patient name",
+        "CNIC",
+        "ANC visits"
+      ],
+      "rows": [
+        [
+          "SND-014",
+          "~",
+          "~",
+          "+42"
+        ],
+        [
+          "SND-015",
+          "~",
+          "~",
+          "+37"
+        ],
+        [
+          "SND-016",
+          "~",
+          "~",
+          "+29"
+        ],
+        [
+          "SND-017",
+          "~",
+          "~",
+          "+51"
+        ]
+      ],
+      "note": "Names and CNICs stay in the facility register. Only facility totals go upward."
+    }
   },
   {
     "topic": "Monthly Reporting · Districts",
@@ -397,7 +435,38 @@
       "PublicHealth",
       "Pakistan"
     ],
-    "alt": "Data Tip: A fixed reporting calendar makes district reports arrive on time. Same date every month, remind before, plan the review, mark holidays early."
+    "alt": "Data Tip: A fixed reporting calendar makes district reports arrive on time. Same date every month, remind before, plan the review, mark holidays early.",
+    "visual": {
+      "type": "calendar",
+      "caption": "One month on the district reporting calendar",
+      "title": "January 2027 · reporting calendar",
+      "ym": [
+        2027,
+        1
+      ],
+      "marks": [
+        {
+          "day": 1,
+          "kind": "holiday",
+          "label": "Public holiday"
+        },
+        {
+          "day": 3,
+          "kind": "remind",
+          "label": "Reminder to facilities"
+        },
+        {
+          "day": 5,
+          "kind": "deadline",
+          "label": "Facility deadline"
+        },
+        {
+          "day": 8,
+          "kind": "review",
+          "label": "District review & sign-off"
+        }
+      ]
+    }
   },
   {
     "topic": "Data Cleaning · HMIS",
@@ -430,7 +499,54 @@
       "DataCleaning",
       "Pakistan"
     ],
-    "alt": "Data Tip: Never clean the original facility file. Keep the raw file, work on a copy, log each change, send fixes back."
+    "alt": "Data Tip: Never clean the original facility file. Keep the raw file, work on a copy, log each change, send fixes back.",
+    "visual": {
+      "type": "sheet",
+      "caption": "A change log kept next to the cleaned copy",
+      "file": "change_log_Dec.xlsx",
+      "cols": [
+        "Facility",
+        "Field",
+        "Old",
+        "New",
+        "Reason",
+        "Confirmed by"
+      ],
+      "rows": [
+        [
+          "BHU-014",
+          "Penta3",
+          "!420",
+          "+42",
+          "Extra zero",
+          "LHS call"
+        ],
+        [
+          "RHC-003",
+          "ANC1",
+          "!-",
+          "+118",
+          "Blank cell",
+          "Register"
+        ],
+        [
+          "BHU-021",
+          "Deliveries",
+          "!9",
+          "+19",
+          "Typo",
+          "FMO visit"
+        ],
+        [
+          "BHU-030",
+          "OPD",
+          "!3120",
+          "+312",
+          "Extra zero",
+          "LHS call"
+        ]
+      ]
+    }
   },
   {
     "topic": "Data Quality · Facilities",
@@ -463,7 +579,36 @@
       "PrimaryHealthCare",
       "Pakistan"
     ],
-    "alt": "Data Tip: Check facility data for completeness, timeliness and consistency before analysis."
+    "alt": "Data Tip: Check facility data for completeness, timeliness and consistency before analysis.",
+    "visual": {
+      "type": "bars",
+      "caption": "Reporting completeness by district, one month",
+      "title": "Facilities that reported this month",
+      "unit": "%",
+      "max": 100,
+      "threshold": 90,
+      "thresholdLabel": "90% expected",
+      "badBelow": 90,
+      "items": [
+        {
+          "label": "District A",
+          "value": 98
+        },
+        {
+          "label": "District B",
+          "value": 94
+        },
+        {
+          "label": "District C",
+          "value": 81
+        },
+        {
+          "label": "District D",
+          "value": 64
+        }
+      ],
+      "note": "A coverage figure from District D rests on only two-thirds of its facilities."
+    }
   },
   {
     "topic": "Field Monitoring",
@@ -496,7 +641,36 @@
       "PublicHealth",
       "Pakistan"
     ],
-    "alt": "Data Tip: Log every field issue. One sheet, fixed categories, weekly review, fix the root cause."
+    "alt": "Data Tip: Log every field issue. One sheet, fixed categories, weekly review, fix the root cause.",
+    "visual": {
+      "type": "bars",
+      "caption": "Field issues logged in four weeks, by type",
+      "title": "issue_log.xlsx · issues by category",
+      "unit": "",
+      "items": [
+        {
+          "label": "Stock-outs",
+          "value": 14,
+          "color": "#E0483A"
+        },
+        {
+          "label": "Register errors",
+          "value": 9,
+          "color": "#F5A524"
+        },
+        {
+          "label": "Staff absent",
+          "value": 6,
+          "color": "#1F5C99"
+        },
+        {
+          "label": "Connectivity",
+          "value": 3,
+          "color": "#17A38A"
+        }
+      ],
+      "note": "Fourteen stock-out calls are not fourteen problems. They are one supply problem."
+    }
   },
   {
     "topic": "Indicators · Coverage",
@@ -529,7 +703,42 @@
       "Immunization",
       "Pakistan"
     ],
-    "alt": "Data Tip: A coverage figure without a target or a trend is just a number. Show target, trend, check the denominator, compare districts."
+    "alt": "Data Tip: A coverage figure without a target or a trend is just a number. Show target, trend, check the denominator, compare districts.",
+    "visual": {
+      "type": "columns",
+      "caption": "The same 72% looks different with a target and a trend",
+      "title": "Penta3 coverage · District X · last 6 months",
+      "unit": "%",
+      "max": 100,
+      "target": 90,
+      "items": [
+        {
+          "label": "Jul",
+          "value": 81
+        },
+        {
+          "label": "Aug",
+          "value": 79
+        },
+        {
+          "label": "Sep",
+          "value": 77
+        },
+        {
+          "label": "Oct",
+          "value": 75
+        },
+        {
+          "label": "Nov",
+          "value": 74
+        },
+        {
+          "label": "Dec",
+          "value": 72,
+          "color": "#E0483A"
+        }
+      ]
+    }
   },
   {
     "topic": "Digital Data Collection",
@@ -562,7 +771,31 @@
       "HealthMIS",
       "Pakistan"
     ],
-    "alt": "Data Tip: A simple online form beats a WhatsApp photo of a register. Structured data, built-in checks, works on any phone, pilot first."
+    "alt": "Data Tip: A simple online form beats a WhatsApp photo of a register. Structured data, built-in checks, works on any phone, pilot first.",
+    "visual": {
+      "type": "phone",
+      "caption": "Same data, two ways of collecting it",
+      "title": "Weekly facility update",
+      "fields": [
+        {
+          "label": "Facility code",
+          "value": "SND-014"
+        },
+        {
+          "label": "Children vaccinated",
+          "value": "46"
+        },
+        {
+          "label": "Vaccine stock-out?",
+          "value": "No"
+        },
+        {
+          "label": "Penta doses used",
+          "value": "4600",
+          "error": "Too high: please check"
+        }
+      ]
+    }
   },
   {
     "topic": "Career · Health MIS",
@@ -595,7 +828,48 @@
       "DataStorytelling",
       "Pakistan"
     ],
-    "alt": "Data Tip: The most valuable health MIS skill is explaining the numbers. Say what changed, why it matters, what to do."
+    "alt": "Data Tip: The most valuable health MIS skill is explaining the numbers. Say what changed, why it matters, what to do.",
+    "visual": {
+      "type": "summary",
+      "caption": "From a table to what a manager needs to hear",
+      "file": "district_summary.xlsx",
+      "cols": [
+        "Month",
+        "ANC1",
+        "ANC4"
+      ],
+      "rows": [
+        [
+          "Oct",
+          "1,240",
+          "612"
+        ],
+        [
+          "Nov",
+          "1,198",
+          "540"
+        ],
+        [
+          "Dec",
+          "1,215",
+          "498"
+        ]
+      ],
+      "lines": [
+        [
+          "Changed",
+          "ANC4 fell for three months while ANC1 held steady"
+        ],
+        [
+          "Matters",
+          "Women register but miss later checkups"
+        ],
+        [
+          "Do",
+          "Follow up ANC defaulters in the two weakest UCs"
+        ]
+      ]
+    }
   },
   {
     "topic": "Power BI · Health Dashboards",
@@ -628,7 +902,52 @@
       "Dashboards",
       "Pakistan"
     ],
-    "alt": "Data Tip: Moving to Power BI? Start with one district report. Pick one report, fix data first, keep it simple, get feedback."
+    "alt": "Data Tip: Moving to Power BI? Start with one district report. Pick one report, fix data first, keep it simple, get feedback.",
+    "visual": {
+      "type": "dashboard",
+      "caption": "Start with one page that answers real questions",
+      "title": "District Health Dashboard · December",
+      "kpis": [
+        {
+          "label": "Reporting rate",
+          "value": "94%",
+          "trend": "▲ 3 pts"
+        },
+        {
+          "label": "Penta3 coverage",
+          "value": "72%",
+          "trend": "▼ 2 pts",
+          "color": "#E0483A",
+          "trendColor": "#E0483A"
+        },
+        {
+          "label": "ANC4 visits",
+          "value": "498",
+          "trend": "▼ 42",
+          "trendColor": "#E0483A"
+        }
+      ],
+      "chartTitle": "Penta3 coverage by tehsil",
+      "bars": [
+        {
+          "label": "Tehsil 1",
+          "value": 84
+        },
+        {
+          "label": "Tehsil 2",
+          "value": 76
+        },
+        {
+          "label": "Tehsil 3",
+          "value": 69
+        },
+        {
+          "label": "Tehsil 4",
+          "value": 58
+        }
+      ],
+      "unit": "%"
+    }
   },
   {
     "topic": "Data Review Meetings",
@@ -661,7 +980,42 @@
       "PrimaryHealthCare",
       "Pakistan"
     ],
-    "alt": "Data Tip: A district data review should end with actions. Three findings, one owner each, start with last month, share the notes."
+    "alt": "Data Tip: A district data review should end with actions. Three findings, one owner each, start with last month, share the notes.",
+    "visual": {
+      "type": "sheet",
+      "caption": "The action list that comes out of the review",
+      "file": "review_actions_Dec.xlsx",
+      "cols": [
+        "Finding",
+        "Action",
+        "Owner",
+        "Due",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Low ANC4 in UC-7",
+          "Trace defaulters",
+          "LHS UC-7",
+          "15 Jan",
+          "+Done"
+        ],
+        [
+          "Penta stock-out",
+          "Request supply",
+          "DSV",
+          "10 Jan",
+          "+Done"
+        ],
+        [
+          "Late reports, 3 BHUs",
+          "Call in-charges",
+          "MIS officer",
+          "8 Jan",
+          "!Pending"
+        ]
+      ]
+    }
   },
   {
     "topic": "Facility Codes · Master List",
@@ -694,7 +1048,20 @@
       "DHIS2",
       "Pakistan"
     ],
-    "alt": "Data Tip: One facility master list prevents most matching errors. One code per facility, same spelling, track changes, share one version."
+    "alt": "Data Tip: One facility master list prevents most matching errors. One code per facility, same spelling, track changes, share one version.",
+    "visual": {
+      "type": "merge",
+      "caption": "Three spellings, one facility",
+      "variants": [
+        "BHU Kot Diji",
+        "Kotdiji BHU",
+        "B.H.U Kot-Diji"
+      ],
+      "leftNote": "Excel and DHIS2 see three facilities",
+      "code": "SND-KHP-014",
+      "name": "BHU Kot Diji",
+      "meta": "Tehsil Kot Diji · District Khairpur"
+    }
   },
   {
     "topic": "Nutrition Programme Data",
@@ -727,7 +1094,57 @@
       "ChildHealth",
       "Pakistan"
     ],
-    "alt": "Data Tip: In nutrition data, defaulters tell you more than admissions. Track exits, watch defaulter rates, look by site, act early."
+    "alt": "Data Tip: In nutrition data, defaulters tell you more than admissions. Track exits, watch defaulter rates, look by site, act early.",
+    "visual": {
+      "type": "stacked",
+      "caption": "Exit outcomes by site, one quarter",
+      "title": "OTP exits by outcome",
+      "legend": [
+        "Cured",
+        "Defaulted",
+        "Died",
+        "Non-response"
+      ],
+      "rows": [
+        {
+          "label": "Site 1",
+          "values": [
+            86,
+            9,
+            1,
+            4
+          ]
+        },
+        {
+          "label": "Site 2",
+          "values": [
+            81,
+            13,
+            1,
+            5
+          ]
+        },
+        {
+          "label": "Site 3",
+          "values": [
+            64,
+            30,
+            1,
+            5
+          ]
+        },
+        {
+          "label": "Site 4",
+          "values": [
+            83,
+            11,
+            1,
+            5
+          ]
+        }
+      ],
+      "note": "Site 3 has as many admissions as the others, but loses almost a third of its children."
+    }
   },
   {
     "topic": "Immunisation Data",
@@ -760,7 +1177,36 @@
       "PrimaryHealthCare",
       "Pakistan"
     ],
-    "alt": "Data Tip: Dropout rates show where immunisation follow-up breaks down. Penta1 to Penta3, by union council, above 10% is a signal, link to defaulter lists."
+    "alt": "Data Tip: Dropout rates show where immunisation follow-up breaks down. Penta1 to Penta3, by union council, above 10% is a signal, link to defaulter lists.",
+    "visual": {
+      "type": "bars",
+      "caption": "Penta1 to Penta3 dropout by union council",
+      "title": "Dropout = (Penta1 − Penta3) ÷ Penta1",
+      "unit": "%",
+      "max": 20,
+      "threshold": 10,
+      "thresholdLabel": "10% flag",
+      "badAbove": 10,
+      "items": [
+        {
+          "label": "UC-1",
+          "value": 4
+        },
+        {
+          "label": "UC-2",
+          "value": 7
+        },
+        {
+          "label": "UC-3",
+          "value": 15
+        },
+        {
+          "label": "UC-4",
+          "value": 12
+        }
+      ],
+      "note": "The district average is 9.5%, which hides two union councils that need help."
+    }
   },
   {
     "topic": "Supervision · Data Verification",
@@ -793,6 +1239,43 @@
       "HealthMIS",
       "Pakistan"
     ],
-    "alt": "Data Tip: Verify a few facility reports against registers every month. Small sample, recount, record the gap, give feedback."
+    "alt": "Data Tip: Verify a few facility reports against registers every month. Small sample, recount, record the gap, give feedback.",
+    "visual": {
+      "type": "sheet",
+      "caption": "A register check during one supervision visit",
+      "file": "verification_BHU-014.xlsx",
+      "cols": [
+        "Indicator",
+        "Register count",
+        "Reported",
+        "Gap"
+      ],
+      "rows": [
+        [
+          "ANC1",
+          "118",
+          "118",
+          "+0"
+        ],
+        [
+          "Penta3",
+          "42",
+          "47",
+          "!+5 over"
+        ],
+        [
+          "Deliveries",
+          "19",
+          "19",
+          "+0"
+        ],
+        [
+          "Family planning",
+          "63",
+          "58",
+          "!−5 under"
+        ]
+      ]
+    }
   }
 ]

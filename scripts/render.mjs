@@ -2,6 +2,7 @@
 // Style: bright infographic (sky-blue background, navy title banner with yellow accent,
 // icon cards, flat illustration, "Key Takeaway" box and a yellow sticky note).
 import { chromium } from 'playwright';
+import { visualHtml, VIS_CSS } from './visuals.mjs';
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const accent = (plain, acc) => {
@@ -107,7 +108,37 @@ const frameTop = (series, h1html, size, sub) => `
   <div class="banner"><div class="spark l">${SPARK}</div><div class="spark r">${SPARK}</div><h1 style="font-size:${size}px">${h1html}</h1></div>
   ${sub ? `<div class="sub">${sub}</div>` : ''}`;
 
+function tipVisualHtml(t, meta) {
+  const cmp = meta.compact || 0;
+  const pts = t.points.slice(0, 4);
+  const h1 = (t.headline.length > 52 ? 48 : 54) - cmp * 4;
+  return `<!doctype html><meta charset="utf-8">${BASE}<style>${VIS_CSS}
+  .vis{margin-top:${26 - cmp * 8}px;background:rgba(255,255,255,.6);border-radius:24px;padding:16px 22px 14px;position:relative}
+  .vis .vh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+  .vis .vh b{font-family:Poppins;font-weight:700;font-size:21px;color:var(--navy)}
+  .vis .vh span{background:#FFF1C7;color:#7A5A00;font-size:14px;font-weight:700;letter-spacing:1px;padding:5px 12px;border-radius:999px}
+  .grid{margin-top:${18 - cmp * 5}px;display:grid;grid-template-columns:1fr 1fr;gap:${14 - cmp * 3}px}
+  .pt{display:flex;gap:14px;align-items:flex-start;padding:${16 - cmp * 3}px 18px}
+  .pt b{display:block;font-family:Poppins;font-weight:700;font-size:${22 - cmp * 2}px;color:var(--ink);line-height:1.15}
+  .pt span{display:block;font-size:${18 - cmp}px;line-height:1.33;color:var(--muted);margin-top:3px}
+  .low{margin-top:${18 - cmp * 5}px;display:grid;grid-template-columns:1fr 290px;gap:22px;align-items:center}
+  .take p{font-size:${22 - cmp}px}
+  .sticky{font-size:${27 - cmp * 3}px}
+  </style>
+  <div class="c">${decor()}
+    ${frameTop(`Data Tip #${meta.no} · ${esc(t.topic)}`, accent(t.headline, t.accent), h1, '')}
+    <div class="vis"><div class="vh"><b>${esc(t.visual.caption || 'How it looks in practice')}</b><span>ILLUSTRATIVE EXAMPLE</span></div><div class="vin">${visualHtml(t.visual)}</div></div>
+    <div class="grid">${pts.map((p, i) => `<div class="cardx pt">${icon(pickIcon(p.title + ' ' + p.text, i), COLORS[i % COLORS.length], 50)}<div><b>${esc(p.title)}</b><span>${esc(p.text)}</span></div></div>`).join('')}</div>
+    <div class="low">
+      <div class="take"><div class="bulb">${BULB}</div><div><div class="lbl">Key Takeaway</div><p>${esc(t.pointer || t.sticky)}</p></div></div>
+      <div class="sticky">${esc(t.sticky)}</div>
+    </div>
+    <div class="foot"><span>Practical tips for health MIS teams in Pakistan</span><span><b>Sarmad Ali</b> · MIS & Data</span></div>
+  </div>`;
+}
+
 function tipHtml(t, meta) {
+  if (t.visual) return tipVisualHtml(t, meta);
   const cmp = meta.compact || 0;
   const pts = t.points.slice(0, 4);
   const h1 = (t.headline.length > 52 ? 50 : 56) - cmp * 4;
@@ -203,6 +234,30 @@ async function renderOnce(kind, content, meta, outPath) {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 });
   await page.setContent(html, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
+  // tip visuals: enlarge the mock visual to use the free space above the footer
+  await page.evaluate(() => {
+    const vin = document.querySelector('.vin'); if (!vin) return;
+    const foot = document.querySelector('.foot'); const low = document.querySelector('.low');
+    const free = foot.getBoundingClientRect().top - 14 - low.getBoundingClientRect().bottom;
+    const h = vin.getBoundingClientRect().height, w = vin.getBoundingClientRect().width;
+    if (free <= 0 || h <= 0) return;
+    let z = Math.min(1.6, (h + free) / h);
+    // shrink the zoom until nothing inside is cut off sideways
+    for (; z > 1; z -= 0.04) {
+      vin.style.zoom = z; vin.style.width = (w / z) + 'px'; vin.style.margin = '0 auto';
+      const fitsV = low.getBoundingClientRect().bottom <= foot.getBoundingClientRect().top - 14;
+      const clipped = [vin, ...vin.querySelectorAll('.vwin')].some(e => e.scrollWidth > e.clientWidth + 1);
+      if (!clipped && fitsV) break;
+    }
+    if (z <= 1) { vin.style.zoom = 1; vin.style.width = ''; }
+    // spread any space that is still left over the panel and the point cards
+    const left = foot.getBoundingClientRect().top - 14 - low.getBoundingClientRect().bottom;
+    if (left > 8) {
+      const vis = document.querySelector('.vis');
+      vis.style.paddingTop = (16 + left * 0.3) + 'px'; vis.style.paddingBottom = (14 + left * 0.3) + 'px';
+      document.querySelectorAll('.pt').forEach(e => { e.style.paddingTop = e.style.paddingBottom = (16 + left * 0.08) + 'px'; });
+    }
+  });
   // layout guard: the last block before the footer must end above it
   const overflow = await page.evaluate(() => {
     const c = document.querySelector('.c'); const foot = document.querySelector('.foot');
