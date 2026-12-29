@@ -4,15 +4,33 @@
     "headline": "A dashboard nobody opens is just a report with colours.",
     "accent": "nobody opens",
     "points": [
-      {"title": "Start with the decision", "text": "Ask who will look at it and what they will do differently after."},
-      {"title": "Fewer charts", "text": "Five KPIs people check beat forty that nobody understands."},
-      {"title": "Show the trend", "text": "This month's number means little without the last few months next to it."},
-      {"title": "Flag what needs action", "text": "Colour only the indicators that are off track, not everything."}
+      {
+        "title": "Start with the decision",
+        "text": "Ask who will look at it and what they will do differently after."
+      },
+      {
+        "title": "Fewer charts",
+        "text": "Five KPIs people check beat forty that nobody understands."
+      },
+      {
+        "title": "Show the trend",
+        "text": "This month's number means little without the last few months next to it."
+      },
+      {
+        "title": "Flag what needs action",
+        "text": "Colour only the indicators that are off track, not everything."
+      }
     ],
     "sticky": "If a chart doesn't lead to action, remove it.",
     "pointer": "Review your dashboard with one real user every quarter",
     "caption": "A dashboard nobody opens is just a report with colours.\n\nWhen we build KPI dashboards for health programmes, it's tempting to add every indicator we collect. The result looks impressive and gets ignored.\n\nWhat makes a dashboard actually used:\n– start from the decision it should support, not the data you have\n– keep it to the handful of KPIs managers really track\n– always show the trend, not just this month's number\n– use colour only to flag what is off track\n\nThe best test is simple: sit with one manager, watch them use it, and remove whatever they skip.\n\nWhat's the one KPI on your dashboard that people actually check every week?",
-    "hashtags": ["Dashboards", "KPI", "MIS", "DataVisualization", "PublicHealth"],
+    "hashtags": [
+      "Dashboards",
+      "KPI",
+      "MIS",
+      "DataVisualization",
+      "PublicHealth"
+    ],
     "alt": "Data Tip: A dashboard nobody opens is just a report with colours. Four points: start with the decision, fewer charts, show the trend, flag what needs action."
   },
   {
@@ -20,15 +38,32 @@
     "headline": "Write the CEO report for a reader with two minutes.",
     "accent": "two minutes",
     "points": [
-      {"title": "Lead with the change", "text": "Open with the few numbers that moved most since last time."},
-      {"title": "Say why", "text": "One line of explanation next to each change saves a meeting."},
-      {"title": "Ask for a decision", "text": "End with what leadership needs to approve or act on."},
-      {"title": "Annex the rest", "text": "Detailed tables go at the back for those who want them."}
+      {
+        "title": "Lead with the change",
+        "text": "Open with the few numbers that moved most since last time."
+      },
+      {
+        "title": "Say why",
+        "text": "One line of explanation next to each change saves a meeting."
+      },
+      {
+        "title": "Ask for a decision",
+        "text": "End with what leadership needs to approve or act on."
+      },
+      {
+        "title": "Annex the rest",
+        "text": "Detailed tables go at the back for those who want them."
+      }
     ],
     "sticky": "Write for the reader, not for the data.",
     "pointer": "Read your report aloud in two minutes before sending",
     "caption": "A CEO report is not a shorter version of the monthly report.\n\nSenior leaders usually have a couple of minutes for it, between meetings. If the key message is on page six, it is effectively missing.\n\nA structure that works well:\n– open with the few numbers that changed most\n– add one line on why each changed\n– end with the decisions or support you need\n– move the detailed tables to an annex\n\nIt takes more effort to write less, but it is the difference between a report that is filed and one that is acted on.\n\nHow do you decide what goes on the first page of a report for leadership?",
-    "hashtags": ["Reporting", "MIS", "Leadership", "DataForDecisionMaking"],
+    "hashtags": [
+      "Reporting",
+      "MIS",
+      "Leadership",
+      "DataForDecisionMaking"
+    ],
     "alt": "Data Tip: Write the CEO report for a reader with two minutes. Lead with the change, say why, ask for a decision, annex the rest."
   },
   {
@@ -36,15 +71,33 @@
     "headline": "Data quality is a people skill before it is a technical one.",
     "accent": "people skill",
     "points": [
-      {"title": "Call, don't only email", "text": "A short call often finds the cause of a repeated error faster than reminders."},
-      {"title": "Ask why, not who", "text": "Understand the process problem instead of blaming the person."},
-      {"title": "Share the results back", "text": "Teams care about data they see being used."},
-      {"title": "Thank the good reporters", "text": "Recognising on-time, clean submissions spreads the habit."}
+      {
+        "title": "Call, don't only email",
+        "text": "A short call often finds the cause of a repeated error faster than reminders."
+      },
+      {
+        "title": "Ask why, not who",
+        "text": "Understand the process problem instead of blaming the person."
+      },
+      {
+        "title": "Share the results back",
+        "text": "Teams care about data they see being used."
+      },
+      {
+        "title": "Thank the good reporters",
+        "text": "Recognising on-time, clean submissions spreads the habit."
+      }
     ],
     "sticky": "Systems matter. Relationships matter more.",
     "pointer": "Coordinating with field focal persons",
     "caption": "Data quality is a people skill before it is a technical one.\n\nWhen you coordinate reporting with many districts, the same errors often repeat. Another reminder email rarely fixes them. Understanding why they happen usually does.\n\nWhat helps:\n– pick up the phone for repeated issues\n– ask what is making the error happen, not who made it\n– share the analysis back so field teams see their data being used\n– publicly thank districts that report on time and clean\n\nTools and validation rules help, but trust with the people entering the data is what keeps quality high month after month.\n\nWhat has worked best for you in improving reporting from the field?",
-    "hashtags": ["DataQuality", "MIS", "Teamwork", "PublicHealth", "Pakistan"],
+    "hashtags": [
+      "DataQuality",
+      "MIS",
+      "Teamwork",
+      "PublicHealth",
+      "Pakistan"
+    ],
     "alt": "Data Tip: Data quality is a people skill before it is a technical one. Call, ask why, share results back, thank good reporters."
   },
   {
@@ -52,15 +105,32 @@
     "headline": "Totals tell you how you're doing. Deviations tell you where to look.",
     "accent": "where to look",
     "points": [
-      {"title": "Define normal", "text": "Set an expected range for each indicator per facility."},
-      {"title": "List the outliers", "text": "Show only facilities outside that range, with the gap."},
-      {"title": "Add a status column", "text": "Track whether each deviation was explained or fixed."},
-      {"title": "Review every week", "text": "Small deviations caught early don't become big ones."}
+      {
+        "title": "Define normal",
+        "text": "Set an expected range for each indicator per facility."
+      },
+      {
+        "title": "List the outliers",
+        "text": "Show only facilities outside that range, with the gap."
+      },
+      {
+        "title": "Add a status column",
+        "text": "Track whether each deviation was explained or fixed."
+      },
+      {
+        "title": "Review every week",
+        "text": "Small deviations caught early don't become big ones."
+      }
     ],
     "sticky": "A short list of outliers beats a 10-page summary.",
     "pointer": "Build it once in Excel with conditional formatting",
     "caption": "Totals tell you how the programme is doing. Deviations tell you where to look.\n\nA district total can look fine while a few facilities have stopped reporting or are reporting impossible numbers. A deviation report puts those few in front of you.\n\nA simple way to build one:\n– define an expected range for each indicator\n– list only the facilities outside it, with the size of the gap\n– add a status column: explained, being checked, fixed\n– review it every week, not just at month end\n\nIt turns monitoring from reading tables into following up on specific places.\n\nDo you use deviation or exception reports in your work?",
-    "hashtags": ["MonitoringAndEvaluation", "MIS", "DataAnalysis", "HealthSystems"],
+    "hashtags": [
+      "MonitoringAndEvaluation",
+      "MIS",
+      "DataAnalysis",
+      "HealthSystems"
+    ],
     "alt": "Data Tip: Totals tell you how you're doing, deviations tell you where to look. Define normal, list outliers, add status column, review weekly."
   },
   {
@@ -68,15 +138,33 @@
     "headline": "Stop copy-pasting district sheets. Combine them once.",
     "accent": "Combine them once",
     "points": [
-      {"title": "One template", "text": "Every district uses the same columns in the same order."},
-      {"title": "One folder", "text": "Save all submissions in a single shared folder."},
-      {"title": "Power Query", "text": "Data › Get Data › From Folder combines every file in one step."},
-      {"title": "Refresh, don't rebuild", "text": "Next month, drop in new files and click Refresh."}
+      {
+        "title": "One template",
+        "text": "Every district uses the same columns in the same order."
+      },
+      {
+        "title": "One folder",
+        "text": "Save all submissions in a single shared folder."
+      },
+      {
+        "title": "Power Query",
+        "text": "Data › Get Data › From Folder combines every file in one step."
+      },
+      {
+        "title": "Refresh, don't rebuild",
+        "text": "Next month, drop in new files and click Refresh."
+      }
     ],
     "sticky": "Build it once. Refresh it every month.",
     "pointer": "Excel › Data › Get Data › From Folder",
     "caption": "If you still copy-paste district sheets into one master file every month, there's a faster way.\n\nExcel's Power Query can combine every file in a folder into one table, and repeat it with one click.\n\nThe setup:\n– give every district the same template with the same columns\n– keep all submissions in one folder\n– use Data › Get Data › From Folder and combine the files\n– next month, add the new files and press Refresh\n\nIt removes hours of manual work and a whole category of copy-paste errors. The first setup takes some patience, after that it pays back every single month.\n\nWhat is the most time-consuming manual step in your monthly reporting?",
-    "hashtags": ["Excel", "PowerQuery", "MIS", "Reporting", "Productivity"],
+    "hashtags": [
+      "Excel",
+      "PowerQuery",
+      "MIS",
+      "Reporting",
+      "Productivity"
+    ],
     "alt": "Data Tip: Stop copy-pasting district sheets, combine them once with Power Query. One template, one folder, Get Data From Folder, refresh monthly."
   },
   {
@@ -84,15 +172,33 @@
     "headline": "Learning DHIS2 is one of the best investments for health MIS staff.",
     "accent": "best investments",
     "points": [
-      {"title": "Start free", "text": "DHIS2 Academy offers free online fundamentals courses."},
-      {"title": "Learn the data model", "text": "Data elements, org units and periods explain most of the system."},
-      {"title": "Practise on the demo", "text": "The public demo instance lets you try everything safely."},
-      {"title": "Link it to your work", "text": "Map your current reports to how DHIS2 would store them."}
+      {
+        "title": "Start free",
+        "text": "DHIS2 Academy offers free online fundamentals courses."
+      },
+      {
+        "title": "Learn the data model",
+        "text": "Data elements, org units and periods explain most of the system."
+      },
+      {
+        "title": "Practise on the demo",
+        "text": "The public demo instance lets you try everything safely."
+      },
+      {
+        "title": "Link it to your work",
+        "text": "Map your current reports to how DHIS2 would store them."
+      }
     ],
     "sticky": "Know the system your data will live in.",
     "pointer": "academy.dhis2.org · free courses",
     "caption": "If you work in health MIS in Pakistan, DHIS2 is worth learning now.\n\nMore and more health departments and programmes run their reporting on it, and people who understand both the system and the field reality are hard to find.\n\nA simple way to start:\n– take the free fundamentals courses on DHIS2 Academy\n– understand the core data model: data elements, organisation units and periods\n– practise on the public demo instance\n– map one of your current reports to how DHIS2 would capture it\n\nEven if your programme uses another system today, the concepts carry over.\n\nAre you using DHIS2 in your work, or planning to learn it?",
-    "hashtags": ["DHIS2", "HMIS", "DigitalHealth", "MIS", "Pakistan"],
+    "hashtags": [
+      "DHIS2",
+      "HMIS",
+      "DigitalHealth",
+      "MIS",
+      "Pakistan"
+    ],
     "alt": "Data Tip: Learning DHIS2 is one of the best investments for health MIS staff. Start free, learn the data model, practise on the demo, link it to your work."
   },
   {
@@ -100,15 +206,32 @@
     "headline": "If two people can't find last month's file, you don't have a system.",
     "accent": "don't have a system",
     "points": [
-      {"title": "One naming rule", "text": "Use the same pattern every time, e.g. YYYY-MM_District_Report."},
-      {"title": "Dates first", "text": "Starting names with the date sorts files in order automatically."},
-      {"title": "Final means final", "text": "Avoid 'final_v2_new'. Keep versions in one archive folder."},
-      {"title": "Write it down", "text": "Put the rule in a short note everyone can see."}
+      {
+        "title": "One naming rule",
+        "text": "Use the same pattern every time, e.g. YYYY-MM_District_Report."
+      },
+      {
+        "title": "Dates first",
+        "text": "Starting names with the date sorts files in order automatically."
+      },
+      {
+        "title": "Final means final",
+        "text": "Avoid 'final_v2_new'. Keep versions in one archive folder."
+      },
+      {
+        "title": "Write it down",
+        "text": "Put the rule in a short note everyone can see."
+      }
     ],
     "sticky": "Good naming is free documentation.",
     "pointer": "Example: 2026-11_DistrictA_Monthly.xlsx",
     "caption": "If two people can't find last month's file, you don't have a data system yet.\n\nFile naming sounds trivial until a report has to be re-done and nobody knows which version is final.\n\nSimple rules that solve most of it:\n– agree one naming pattern and use it every time\n– start names with the date (year-month) so files sort themselves\n– no more \"final_v2_new\": keep old versions in an archive folder\n– write the rule down where the whole team can see it\n\nIt costs nothing, and it saves time every single week.\n\nWhat naming rule does your team use for reports and data files?",
-    "hashtags": ["DataManagement", "MIS", "Productivity", "Reporting"],
+    "hashtags": [
+      "DataManagement",
+      "MIS",
+      "Productivity",
+      "Reporting"
+    ],
     "alt": "Data Tip: If two people can't find last month's file, you don't have a system. One naming rule, dates first, final means final, write it down."
   },
   {
@@ -116,15 +239,32 @@
     "headline": "Every indicator needs a definition sheet before it needs a chart.",
     "accent": "definition sheet",
     "points": [
-      {"title": "Numerator & denominator", "text": "Write exactly what is counted on top and on the bottom."},
-      {"title": "Source", "text": "Name the register or form each number comes from."},
-      {"title": "Frequency", "text": "State how often it is reported and by whom."},
-      {"title": "Known issues", "text": "Note common errors so new staff don't repeat them."}
+      {
+        "title": "Numerator & denominator",
+        "text": "Write exactly what is counted on top and on the bottom."
+      },
+      {
+        "title": "Source",
+        "text": "Name the register or form each number comes from."
+      },
+      {
+        "title": "Frequency",
+        "text": "State how often it is reported and by whom."
+      },
+      {
+        "title": "Known issues",
+        "text": "Note common errors so new staff don't repeat them."
+      }
     ],
     "sticky": "Same name, different formula = two indicators.",
     "pointer": "Keep one indicator reference sheet for the whole programme",
     "caption": "Every indicator needs a definition sheet before it needs a chart.\n\nTwo districts can report the same indicator name and still be counting different things. When that happens, comparisons and totals stop meaning anything.\n\nA one-page reference for each indicator should cover:\n– the exact numerator and denominator\n– the source register or form\n– reporting frequency and who reports it\n– known issues and common mistakes\n\nIt also makes onboarding new staff much easier, because the logic is written down instead of living in one person's head.\n\nDoes your programme keep an indicator reference sheet?",
-    "hashtags": ["MonitoringAndEvaluation", "Indicators", "MIS", "DataQuality"],
+    "hashtags": [
+      "MonitoringAndEvaluation",
+      "Indicators",
+      "MIS",
+      "DataQuality"
+    ],
     "alt": "Data Tip: Every indicator needs a definition sheet before it needs a chart. Numerator and denominator, source, frequency, known issues."
   },
   {
@@ -132,15 +272,32 @@
     "headline": "XLOOKUP removes most of the headaches of VLOOKUP.",
     "accent": "XLOOKUP",
     "points": [
-      {"title": "Look left or right", "text": "The return column no longer has to be to the right."},
-      {"title": "Exact match by default", "text": "No more forgetting FALSE at the end."},
-      {"title": "Built-in 'not found'", "text": "Add a message like \"Missing\" instead of #N/A."},
-      {"title": "Safer when columns move", "text": "Inserting a column doesn't break the formula."}
+      {
+        "title": "Look left or right",
+        "text": "The return column no longer has to be to the right."
+      },
+      {
+        "title": "Exact match by default",
+        "text": "No more forgetting FALSE at the end."
+      },
+      {
+        "title": "Built-in 'not found'",
+        "text": "Add a message like \"Missing\" instead of #N/A."
+      },
+      {
+        "title": "Safer when columns move",
+        "text": "Inserting a column doesn't break the formula."
+      }
     ],
     "sticky": "=XLOOKUP(code, list, result, \"Missing\")",
     "pointer": "Available in Excel 2021 and Microsoft 365",
     "caption": "If you still use VLOOKUP to match facility codes across sheets, try XLOOKUP.\n\nIt does the same job with fewer ways to go wrong:\n– the result column can be on either side\n– exact match is the default\n– you can show a clear message like \"Missing\" instead of #N/A\n– inserting columns doesn't silently break the formula\n\nFor monthly MIS work, where you match facility lists, codes and targets again and again, that means fewer silent errors in the final report.\n\nThe pattern: =XLOOKUP(code, code_list, result_list, \"Missing\")\n\nWhich Excel function saves you the most time in reporting?",
-    "hashtags": ["Excel", "DataAnalysis", "MIS", "Productivity"],
+    "hashtags": [
+      "Excel",
+      "DataAnalysis",
+      "MIS",
+      "Productivity"
+    ],
     "alt": "Data Tip: XLOOKUP removes most of the headaches of VLOOKUP. Looks either direction, exact match by default, built-in not-found message, safer when columns move."
   },
   {
@@ -148,175 +305,494 @@
     "headline": "Choose the chart for the question, not for the looks.",
     "accent": "for the question",
     "points": [
-      {"title": "Change over time", "text": "Use a line chart."},
-      {"title": "Compare districts", "text": "Use sorted horizontal bars."},
-      {"title": "Progress to target", "text": "Use a bar with a target line."},
-      {"title": "Avoid 3D and pies", "text": "They make small differences hard to read."}
+      {
+        "title": "Change over time",
+        "text": "Use a line chart."
+      },
+      {
+        "title": "Compare districts",
+        "text": "Use sorted horizontal bars."
+      },
+      {
+        "title": "Progress to target",
+        "text": "Use a bar with a target line."
+      },
+      {
+        "title": "Avoid 3D and pies",
+        "text": "They make small differences hard to read."
+      }
     ],
     "sticky": "Sort your bars. Always.",
     "pointer": "One message per chart, written as its title",
     "caption": "Choose the chart for the question, not for the looks.\n\nIn programme reports, most charts answer one of a few questions, and each has a chart that answers it best:\n– how is it changing over time? Line chart\n– which districts are ahead or behind? Sorted horizontal bars\n– are we on track to the target? Bar with a target line\n– avoid 3D charts and crowded pies, they hide differences\n\nOne more habit that helps: write the message as the chart title, like \"Three districts are below 60% coverage\", instead of just \"Coverage by district\".\n\nWhat's a chart type you've stopped using in reports?",
-    "hashtags": ["DataVisualization", "Reporting", "MIS", "PublicHealth"],
+    "hashtags": [
+      "DataVisualization",
+      "Reporting",
+      "MIS",
+      "PublicHealth"
+    ],
     "alt": "Data Tip: Choose the chart for the question. Line for change over time, sorted bars to compare districts, bar with target line for progress, avoid 3D and pies."
   },
   {
-    "topic": "Data Protection",
-    "headline": "Health data deserves the same care as patients do.",
-    "accent": "same care",
+    "topic": "Health Data · Privacy",
+    "headline": "Patient registers at a BHU deserve the same privacy as the patient.",
+    "accent": "same privacy",
     "points": [
-      {"title": "Share the minimum", "text": "Send only the columns the receiver actually needs."},
-      {"title": "Remove identifiers", "text": "Names, phone and ID numbers stay out of shared reports."},
-      {"title": "Lock the files", "text": "Password-protect sheets with personal data."},
-      {"title": "Watch the WhatsApp groups", "text": "Screenshots of registers travel further than you think."}
+      {
+        "title": "Share codes, not names",
+        "text": "Send facility totals upward. Names and CNICs stay at the facility."
+      },
+      {
+        "title": "Lock the shared sheet",
+        "text": "Give view access by default. Edit access only to those who enter data."
+      },
+      {
+        "title": "No register photos on WhatsApp",
+        "text": "A photo of a register page shares every patient on it."
+      },
+      {
+        "title": "Remove what you don't need",
+        "text": "Drop phone numbers and addresses before any analysis file leaves the office."
+      }
     ],
-    "sticky": "Aggregate before you share.",
-    "pointer": "Good practice for anyone handling beneficiary data",
-    "caption": "Health data deserves the same care as patients do.\n\nProgramme data often includes names, phone numbers and ID numbers of mothers and children. In day-to-day reporting it is easy to share more than needed.\n\nA few habits that protect people:\n– share only the columns the receiver needs\n– remove names, phone and ID numbers from anything shared widely\n– password-protect files that contain personal data\n– be careful with screenshots of registers in group chats\n\nAggregated numbers are usually enough for decisions. Personal details should stay with the people who need them for care.\n\nHow does your team handle personal data in reports?",
-    "hashtags": ["DataProtection", "HealthData", "MIS", "Ethics"],
-    "alt": "Data Tip: Health data deserves the same care as patients. Share the minimum, remove identifiers, lock the files, watch the WhatsApp groups."
+    "sticky": "Protect the data, protect the patient.",
+    "pointer": "Share the minimum data needed for the decision",
+    "caption": "Patient data from a BHU or RHC deserves the same care as the patient.\n\nIn day-to-day reporting it is easy to forget that every row is a mother, a child or a family.\n\nSimple habits that protect them:\n– send facility totals upward, keep names and CNIC numbers at the facility\n– give view-only access to shared sheets by default\n– stop sharing photos of register pages on WhatsApp\n– remove phone numbers and addresses before an analysis file leaves the office\n\nNone of this needs new software. It needs a team agreement.\n\nWhat rule does your team follow for sharing patient-level data?",
+    "hashtags": [
+      "HealthData",
+      "DataProtection",
+      "HealthMIS",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: Patient registers at a BHU deserve the same privacy as the patient. Share codes not names, lock shared sheets, no register photos, remove what you don't need."
   },
   {
-    "topic": "Monthly Reporting",
-    "headline": "A reporting calendar prevents half of all late reports.",
-    "accent": "reporting calendar",
+    "topic": "Monthly Reporting · Districts",
+    "headline": "A fixed reporting calendar makes district reports arrive on time.",
+    "accent": "fixed reporting calendar",
     "points": [
-      {"title": "Fix the dates", "text": "Same submission day every month, known by every district."},
-      {"title": "Remind before, not after", "text": "A reminder two days ahead beats a warning two days late."},
-      {"title": "Plan the review", "text": "Block time for checking before the report is due upward."},
-      {"title": "Mark holidays early", "text": "Adjust deadlines around Eid and public holidays in advance."}
+      {
+        "title": "Same date every month",
+        "text": "Every facility and district knows the submission day in advance."
+      },
+      {
+        "title": "Remind before, not after",
+        "text": "A reminder two days ahead beats a warning two days late."
+      },
+      {
+        "title": "Plan the review",
+        "text": "Block time for checking before the report goes to the province."
+      },
+      {
+        "title": "Mark holidays early",
+        "text": "Adjust deadlines around Eid and public holidays in advance."
+      }
     ],
     "sticky": "Predictable deadlines get predictable data.",
-    "pointer": "Share the calendar at the start of the year",
-    "caption": "A shared reporting calendar prevents half of all late reports.\n\nWhen deadlines move every month, districts treat them as flexible. When they are fixed and known in advance, submissions become a routine.\n\nWhat a simple calendar should include:\n– the same submission date each month\n– reminders a couple of days before the deadline, not after\n– time set aside for checking before your own report is due\n– adjusted dates around Eid and public holidays, announced early\n\nIt sounds basic, but it shifts follow-up from chasing to checking.\n\nDo the districts you work with have a fixed reporting calendar?",
-    "hashtags": ["Reporting", "MIS", "Planning", "PublicHealth"],
-    "alt": "Data Tip: A reporting calendar prevents half of all late reports. Fix the dates, remind before, plan the review, mark holidays early."
+    "pointer": "Share the calendar with all districts at the start of the year",
+    "caption": "When reporting deadlines move every month, districts treat them as flexible.\n\nWhen dates are fixed and known in advance, submission becomes a routine instead of a chase.\n\nA simple reporting calendar should include:\n– the same submission date every month for facilities and districts\n– reminders a couple of days before the deadline, not after\n– time set aside for checking before the report goes to the province\n– adjusted dates around Eid and public holidays, announced early\n\nIt sounds basic, but it shifts the MIS team's work from chasing to checking.\n\nDo the districts you work with follow a fixed reporting calendar?",
+    "hashtags": [
+      "HealthMIS",
+      "Reporting",
+      "PublicHealth",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: A fixed reporting calendar makes district reports arrive on time. Same date every month, remind before, plan the review, mark holidays early."
   },
   {
-    "topic": "Data Cleaning",
-    "headline": "Never clean the original file. Clean a copy and log the changes.",
-    "accent": "log the changes",
+    "topic": "Data Cleaning · HMIS",
+    "headline": "Never clean the original facility file. Clean a copy and log it.",
+    "accent": "Clean a copy",
     "points": [
-      {"title": "Keep the raw file", "text": "Save what districts sent, untouched, in a raw folder."},
-      {"title": "Work on a copy", "text": "All corrections happen in a separate working file."},
-      {"title": "Keep a change log", "text": "What changed, why, and who confirmed it."},
-      {"title": "Feed it back", "text": "Send recurring corrections back to the source."}
+      {
+        "title": "Keep the raw file",
+        "text": "Save what the facility sent exactly as it arrived."
+      },
+      {
+        "title": "Work on a copy",
+        "text": "All corrections happen in a separate, dated file."
+      },
+      {
+        "title": "Log each change",
+        "text": "Facility, field, old value, new value, reason and who confirmed it."
+      },
+      {
+        "title": "Send fixes back",
+        "text": "Tell the facility what changed so the register is corrected too."
+      }
     ],
     "sticky": "If you can't explain a change, don't make it.",
-    "pointer": "Simple audit trail for programme data",
-    "caption": "Never clean the original file. Clean a copy and keep a log of what you changed.\n\nWhen a number in a report is questioned months later, you need to show where it came from and why it was corrected.\n\nA simple audit trail:\n– keep the raw submissions untouched in their own folder\n– do all corrections in a working copy\n– record every change: what, why, and who confirmed it with the field\n– send recurring corrections back so the source gets fixed too\n\nIt protects the data, the team and the credibility of every report you publish.\n\nDo you keep a change log when cleaning programme data?",
-    "hashtags": ["DataCleaning", "DataQuality", "MIS", "MonitoringAndEvaluation"],
-    "alt": "Data Tip: Never clean the original file, clean a copy and log the changes. Keep the raw file, work on a copy, keep a change log, feed it back."
-  },
-  {
-    "topic": "Pivot Tables",
-    "headline": "Pivot tables answer in seconds what formulas take an hour to build.",
-    "accent": "in seconds",
-    "points": [
-      {"title": "Tidy data first", "text": "One row per record, one column per field, no merged cells."},
-      {"title": "Format as Table", "text": "Ctrl+T, so new rows are included automatically."},
-      {"title": "Drag, don't type", "text": "Districts in rows, months in columns, values in the middle."},
-      {"title": "Add slicers", "text": "Let managers filter by district with one click."}
+    "pointer": "A change log protects you when numbers are questioned",
+    "caption": "Never clean the original facility file.\n\nWhen a district or donor later asks why a number changed, the raw file and a change log are your only defence.\n\nA simple routine:\n– save the file exactly as the facility sent it\n– make every correction in a separate, dated copy\n– log facility, field, old value, new value, reason and who confirmed it\n– send corrections back so the facility register is fixed too\n\nThe last step matters most. Otherwise the same error comes back next month.\n\nDoes your team keep a change log when cleaning health data?",
+    "hashtags": [
+      "DataQuality",
+      "HealthMIS",
+      "DataCleaning",
+      "Pakistan"
     ],
-    "sticky": "Tidy data in, quick answers out.",
-    "pointer": "Insert › PivotTable · then Insert › Slicer",
-    "caption": "Pivot tables answer in seconds what nested formulas take an hour to build.\n\nFor quick questions like \"which districts dropped this month?\" or \"how does this quarter compare to last?\", a pivot table is usually the fastest tool in Excel.\n\nTo make them work well:\n– keep the data tidy: one row per record, no merged cells\n– format the data as a Table (Ctrl+T) so new rows are picked up\n– drag districts to rows, months to columns, values to the middle\n– add slicers so managers can filter without touching formulas\n\nWhat's a question you answer with pivot tables every month?",
-    "hashtags": ["Excel", "PivotTables", "DataAnalysis", "MIS"],
-    "alt": "Data Tip: Pivot tables answer in seconds what formulas take an hour to build. Tidy data first, format as table, drag fields, add slicers."
+    "alt": "Data Tip: Never clean the original facility file. Keep the raw file, work on a copy, log each change, send fixes back."
   },
   {
-    "topic": "MIS Troubleshooting",
+    "topic": "Data Quality · Facilities",
+    "headline": "Check facility data for three things before you analyse it.",
+    "accent": "three things",
+    "points": [
+      {
+        "title": "Completeness",
+        "text": "Did every facility report? Which ones are missing this month?"
+      },
+      {
+        "title": "Timeliness",
+        "text": "How many reports arrived by the deadline, not a week later?"
+      },
+      {
+        "title": "Consistency",
+        "text": "Does a figure jump far above or below the facility's usual months?"
+      },
+      {
+        "title": "Then analyse",
+        "text": "Coverage figures are only as reliable as these three checks."
+      }
+    ],
+    "sticky": "Check first. Conclude later.",
+    "pointer": "Report completeness and timeliness alongside every coverage figure",
+    "caption": "Before analysing health facility data, check three things.\n\n– Completeness: did every facility report, and which ones are missing?\n– Timeliness: how many reports arrived by the deadline?\n– Consistency: does any figure jump far above or below that facility's usual months?\n\nA district coverage figure built on 60% of facilities is a different story from one built on 98%.\n\nA good habit: show reporting completeness and timeliness next to every coverage figure in your report, so readers know how much to trust it.\n\nWhich data quality check catches the most problems in your district?",
+    "hashtags": [
+      "DataQuality",
+      "HMIS",
+      "PrimaryHealthCare",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: Check facility data for completeness, timeliness and consistency before analysis."
+  },
+  {
+    "topic": "Field Monitoring",
     "headline": "Log every field issue. Patterns appear by the third week.",
     "accent": "Patterns appear",
     "points": [
-      {"title": "One issue log", "text": "Date, district, what happened, who reported it."},
-      {"title": "Tag the cause", "text": "Login, network, training, form design or data entry."},
-      {"title": "Track resolution", "text": "Open, in progress, resolved, with the fix noted."},
-      {"title": "Review monthly", "text": "The most common cause tells you what to fix first."}
+      {
+        "title": "One simple sheet",
+        "text": "Date, district, facility, issue, action taken and status."
+      },
+      {
+        "title": "Same categories",
+        "text": "Staff, stock, connectivity, register, form errors: keep labels fixed."
+      },
+      {
+        "title": "Review weekly",
+        "text": "Count issues by type and district every week."
+      },
+      {
+        "title": "Fix the root cause",
+        "text": "Repeated issues need training or process changes, not reminders."
+      }
     ],
-    "sticky": "Fix the pattern, not just the ticket.",
-    "pointer": "A shared sheet is enough to start",
-    "caption": "Log every MIS issue that comes from the field. By the third week, patterns start to appear.\n\nWhen problems are solved one call at a time, the same issue can keep coming back from different districts without anyone noticing.\n\nA simple issue log:\n– date, district, what happened and who reported it\n– a cause tag: login, network, training, form design or data entry\n– status and the fix that worked\n– a monthly look at which causes repeat most\n\nOften the biggest improvement comes from fixing one common cause, like a confusing form field, rather than many individual tickets.\n\nHow do you track MIS issues from the field?",
-    "hashtags": ["MIS", "Troubleshooting", "DataQuality", "HealthSystems"],
-    "alt": "Data Tip: Log every field issue, patterns appear by the third week. One issue log, tag the cause, track resolution, review monthly."
+    "sticky": "One issue is a call. Ten is a pattern.",
+    "pointer": "Use the issue log in your monthly review meeting",
+    "caption": "Every field issue that reaches the MIS team should go into one log.\n\nA single call about a missing register looks small. Ten calls from the same district in a month point to a training gap or a supply problem.\n\nKeep it simple:\n– one sheet: date, district, facility, issue, action, status\n– fixed categories: staff, stock, connectivity, register, form errors\n– count issues by type and district every week\n– bring repeated issues to the review meeting and fix the cause\n\nThe log turns firefighting into evidence for decisions.\n\nHow does your team track field issues today?",
+    "hashtags": [
+      "Monitoring",
+      "HealthMIS",
+      "PublicHealth",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: Log every field issue. One sheet, fixed categories, weekly review, fix the root cause."
   },
   {
-    "topic": "Targets · Coverage",
-    "headline": "A number without a target or a trend is just a number.",
-    "accent": "just a number",
+    "topic": "Indicators · Coverage",
+    "headline": "A coverage figure without a target or a trend is just a number.",
+    "accent": "target or a trend",
     "points": [
-      {"title": "Against target", "text": "Show how far each district is from its target."},
-      {"title": "Against last period", "text": "Show if it is improving or slipping."},
-      {"title": "Against peers", "text": "Show where it stands among similar districts."},
-      {"title": "Say it in words", "text": "Add one line: on track, at risk, or off track."}
+      {
+        "title": "Show the target",
+        "text": "72% means nothing until you know the target was 90%."
+      },
+      {
+        "title": "Show the trend",
+        "text": "Is it rising, falling or flat over the last six months?"
+      },
+      {
+        "title": "Check the denominator",
+        "text": "Old population estimates can push coverage above 100% or far below."
+      },
+      {
+        "title": "Compare districts",
+        "text": "Side-by-side districts show where support is needed first."
+      }
     ],
     "sticky": "Context turns numbers into decisions.",
-    "pointer": "Add target, trend and peer columns to every key table",
-    "caption": "A number without a target or a trend is just a number.\n\n\"District A registered 312 women this month\" doesn't tell a manager whether to worry or celebrate. Context does.\n\nEvery key figure is more useful with:\n– the target, and the gap to it\n– the previous period, to show direction\n– similar districts, to show where it stands\n– a plain-language status: on track, at risk, off track\n\nIt takes a few extra columns and turns a table of figures into something people can act on.\n\nWhich of these comparisons do your reports already include?",
-    "hashtags": ["MonitoringAndEvaluation", "Reporting", "KPI", "MIS"],
-    "alt": "Data Tip: A number without a target or a trend is just a number. Compare against target, last period and peers, and say the status in words."
+    "pointer": "Every coverage figure needs a target, a trend and a denominator note",
+    "caption": "A coverage figure on its own tells you very little.\n\n72% immunisation coverage sounds fine until you see the target was 90% and the trend has been falling for four months.\n\nBefore sharing any coverage figure:\n– show the target next to it\n– show the trend over at least six months\n– check the denominator; outdated population estimates can push coverage above 100% or far below\n– compare districts side by side to see where support is needed\n\nThe denominator problem is common in Pakistan's district data. It is worth a footnote every time.\n\nHow does your programme handle unrealistic denominators?",
+    "hashtags": [
+      "MonitoringAndEvaluation",
+      "HealthMIS",
+      "Immunization",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: A coverage figure without a target or a trend is just a number. Show target, trend, check the denominator, compare districts."
   },
   {
-    "topic": "Google Sheets · Forms",
+    "topic": "Digital Data Collection",
     "headline": "A simple online form beats a WhatsApp photo of a register.",
     "accent": "simple online form",
     "points": [
-      {"title": "Structured from the start", "text": "Each answer lands in its own column, ready to analyse."},
-      {"title": "Validation built in", "text": "Dropdowns and number limits stop common errors."},
-      {"title": "Timestamped", "text": "You know exactly when each district submitted."},
-      {"title": "Free tools work", "text": "Google Forms or KoboToolbox are enough to start."}
+      {
+        "title": "Structured data",
+        "text": "Each field lands in its own column, ready to analyse."
+      },
+      {
+        "title": "Built-in checks",
+        "text": "Required fields and valid ranges stop errors at entry."
+      },
+      {
+        "title": "Works on any phone",
+        "text": "Field staff can submit from a basic smartphone."
+      },
+      {
+        "title": "Pilot first",
+        "text": "Test with three facilities before rolling out to a district."
+      }
     ],
-    "sticky": "Collect it clean, don't type it twice.",
-    "pointer": "Try it first for one small weekly report",
-    "caption": "A simple online form beats a WhatsApp photo of a register.\n\nPhotos and messages have to be typed again at head office, which takes time and adds errors. A form collects the data in a clean structure from the start.\n\nWhy it helps:\n– every answer lands in its own column, ready for analysis\n– dropdowns and number limits prevent common mistakes\n– each submission is timestamped, so timeliness tracks itself\n– free tools like Google Forms or KoboToolbox are enough to begin\n\nStart with one small weekly report and expand once the teams are comfortable.\n\nWhat tools do you use to collect data from the field?",
-    "hashtags": ["DataCollection", "MIS", "DigitalHealth", "KoboToolbox"],
-    "alt": "Data Tip: A simple online form beats a WhatsApp photo of a register. Structured, validation built in, timestamped, free tools work."
+    "sticky": "Capture it right once, not retype it twice.",
+    "pointer": "Start with one short form for one indicator",
+    "caption": "Many health teams still collect field updates as photos of register pages on WhatsApp.\n\nSomeone then has to retype every number, and every retype is a chance for error.\n\nA simple online form (Google Forms, KoboToolbox or similar) changes that:\n– each answer lands in its own column, ready for analysis\n– required fields and valid ranges stop errors at entry\n– staff can submit from a basic smartphone\n– start with three facilities, fix the form, then expand\n\nKeep patient names and CNICs out of these forms unless there is a clear need and approval.\n\nWhat tool does your team use for quick field data collection?",
+    "hashtags": [
+      "DigitalHealth",
+      "DataCollection",
+      "HealthMIS",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: A simple online form beats a WhatsApp photo of a register. Structured data, built-in checks, works on any phone, pilot first."
   },
   {
-    "topic": "Career · MIS",
-    "headline": "The most valuable MIS skill isn't Excel. It's explaining the numbers.",
+    "topic": "Career · Health MIS",
+    "headline": "The most valuable health MIS skill is explaining the numbers.",
     "accent": "explaining the numbers",
     "points": [
-      {"title": "Know the programme", "text": "Understand what each indicator means in the field."},
-      {"title": "Say it simply", "text": "Explain a trend in one sentence a manager remembers."},
-      {"title": "Bring the 'so what'", "text": "Suggest what could be done about it."},
-      {"title": "Keep learning tools", "text": "Excel, Power BI, DHIS2 make the work faster, not more meaningful."}
+      {
+        "title": "Say what changed",
+        "text": "Lead with the change, not with the table."
+      },
+      {
+        "title": "Say why it matters",
+        "text": "Link the number to mothers, children or services."
+      },
+      {
+        "title": "Say what to do",
+        "text": "Every finding should end with a suggested action."
+      },
+      {
+        "title": "Speak their language",
+        "text": "Managers need decisions, not formulas or pivot tables."
+      }
     ],
-    "sticky": "Tools change. Clear thinking stays.",
-    "pointer": "Advice for anyone starting in health MIS",
-    "caption": "The most valuable skill in MIS isn't Excel. It's explaining what the numbers mean.\n\nTools matter and are worth learning. But the people others rely on are the ones who can look at a table and say clearly what changed, why it might have changed, and what could be done.\n\nWhat builds that skill:\n– understand the programme behind each indicator\n– practise explaining a trend in one simple sentence\n– always add the \"so what\" for managers\n– keep learning tools like Power BI and DHIS2 to do it faster\n\nWhat skill has helped you most in your data or MIS career?",
-    "hashtags": ["Career", "MIS", "DataAnalysis", "PublicHealth"],
-    "alt": "Data Tip: The most valuable MIS skill is explaining the numbers. Know the programme, say it simply, bring the so-what, keep learning tools."
+    "sticky": "Data people who explain get heard.",
+    "pointer": "Practise a one-minute summary of every report you make",
+    "caption": "The most valuable skill in health MIS isn't Excel or DHIS2. It is explaining what the numbers mean.\n\nA district manager doesn't need the pivot table. They need three sentences:\n– what changed\n– why it matters for mothers, children or services\n– what should be done next\n\nThe people who can do this get invited into decision meetings, not just asked for data.\n\nTry it with your next report: write the one-minute summary first, then build the tables.\n\nWhat helped you most in learning to present data to managers?",
+    "hashtags": [
+      "HealthMIS",
+      "CareerGrowth",
+      "DataStorytelling",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: The most valuable health MIS skill is explaining the numbers. Say what changed, why it matters, what to do."
   },
   {
-    "topic": "Power BI",
-    "headline": "Moving from Excel to Power BI? Start with one report, not ten.",
-    "accent": "one report",
+    "topic": "Power BI · Health Dashboards",
+    "headline": "Moving to Power BI? Start with one district report, not ten.",
+    "accent": "one district report",
     "points": [
-      {"title": "Pick a monthly report", "text": "Choose one you rebuild by hand every month."},
-      {"title": "Clean in Power Query", "text": "Do the shaping once, then refresh."},
-      {"title": "Few visuals", "text": "Recreate what people already use before adding more."},
-      {"title": "Share and get feedback", "text": "Ask users what they open first."}
+      {
+        "title": "Pick one report",
+        "text": "Choose the monthly report managers already read."
+      },
+      {
+        "title": "Fix the data first",
+        "text": "Clean facility codes and names before building visuals."
+      },
+      {
+        "title": "Keep it simple",
+        "text": "Three to five visuals that answer real questions."
+      },
+      {
+        "title": "Get feedback",
+        "text": "Ask the district manager what they would remove."
+      }
     ],
-    "sticky": "Automate what you repeat.",
-    "pointer": "Power BI Desktop is free to download",
-    "caption": "Moving from Excel to Power BI? Start with one report, not ten.\n\nMany teams try to move everything at once and end up with dashboards nobody trusts. Starting small builds skills and confidence.\n\nA practical path:\n– choose one monthly report you rebuild by hand every time\n– do the data shaping in Power Query so it refreshes\n– recreate the visuals people already use before adding new ones\n– share it with a few users and ask what they look at first\n\nOnce one report saves real time, the case for the next one makes itself.\n\nHave you moved any of your reporting to Power BI yet?",
-    "hashtags": ["PowerBI", "Excel", "DataAnalysis", "MIS"],
-    "alt": "Data Tip: Moving from Excel to Power BI, start with one report. Pick a monthly report, clean in Power Query, few visuals, share and get feedback."
+    "sticky": "One dashboard used beats ten ignored.",
+    "pointer": "Build for the questions managers already ask",
+    "caption": "Moving health reporting from Excel to Power BI? Start with one report, not ten.\n\nTeams often try to rebuild everything at once and end up with dashboards nobody opens.\n\nA steadier path:\n– pick the monthly report managers already read\n– clean facility codes and names before building any visual\n– keep it to three to five visuals that answer real questions\n– ask the district manager what they would remove\n\nOnce one dashboard is used every month, the next ones are easier to justify.\n\nIs your team using Power BI, DHIS2 dashboards or still Excel for health reporting?",
+    "hashtags": [
+      "PowerBI",
+      "HealthMIS",
+      "Dashboards",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: Moving to Power BI? Start with one district report. Pick one report, fix data first, keep it simple, get feedback."
   },
   {
     "topic": "Data Review Meetings",
-    "headline": "A data review meeting should end with actions, not just slides.",
-    "accent": "actions",
+    "headline": "A district data review should end with actions, not just slides.",
+    "accent": "actions, not just slides",
     "points": [
-      {"title": "Send data before", "text": "Share the key tables a day before the meeting."},
-      {"title": "Discuss the outliers", "text": "Spend time on what is off track, not on what's fine."},
-      {"title": "Agree owners", "text": "Every issue gets a person and a date."},
-      {"title": "Start with last actions", "text": "Next meeting opens with what was done."}
+      {
+        "title": "Three findings only",
+        "text": "Pick the issues that matter most this month."
+      },
+      {
+        "title": "One owner each",
+        "text": "Every action has a name and a deadline."
+      },
+      {
+        "title": "Start with last month",
+        "text": "Review last month's actions before new data."
+      },
+      {
+        "title": "Share the notes",
+        "text": "Send actions to all districts the same day."
+      }
     ],
     "sticky": "No owner, no action.",
-    "pointer": "Keep a one-page action tracker",
-    "caption": "A data review meeting should end with actions, not just slides.\n\nReview meetings are where data can turn into decisions, but they often become a walk-through of tables that everyone has already seen.\n\nWhat makes them useful:\n– share the key tables a day before\n– spend the time on what is off track\n– give every issue an owner and a date\n– start the next meeting by checking what was done\n\nA one-page action tracker is often the most valuable output of the whole meeting.\n\nHow are data review meetings run in your organisation?",
-    "hashtags": ["DataForDecisionMaking", "MonitoringAndEvaluation", "Leadership", "MIS"],
-    "alt": "Data Tip: A data review meeting should end with actions. Send data before, discuss outliers, agree owners, start with last actions."
+    "pointer": "Track review actions in one shared sheet",
+    "caption": "Many district data review meetings end the same way: good slides, no follow-up.\n\nA review only improves services when it produces actions.\n\nA simple format:\n– focus on three findings that matter most this month\n– give every action one owner and a deadline\n– open the next meeting by reviewing last month's actions\n– share the action list with all districts the same day\n\nOver a few months, the action list becomes the best record of what the data actually changed.\n\nHow does your team follow up on data review meetings?",
+    "hashtags": [
+      "DataUse",
+      "HealthMIS",
+      "PrimaryHealthCare",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: A district data review should end with actions. Three findings, one owner each, start with last month, share the notes."
+  },
+  {
+    "topic": "Facility Codes · Master List",
+    "headline": "One facility master list prevents most matching errors.",
+    "accent": "facility master list",
+    "points": [
+      {
+        "title": "One code per facility",
+        "text": "Every BHU, RHC and dispensary gets one permanent code."
+      },
+      {
+        "title": "Same spelling everywhere",
+        "text": "Names and tehsils match across every sheet and system."
+      },
+      {
+        "title": "Track changes",
+        "text": "Record openings, closures, upgrades and renamed facilities."
+      },
+      {
+        "title": "Share one version",
+        "text": "All teams use the same, dated list."
+      }
+    ],
+    "sticky": "Match on codes, never on names.",
+    "pointer": "Assign one person to maintain the master list",
+    "caption": "Many reporting errors start with facility names.\n\n\"BHU Kot Diji\", \"Kotdiji BHU\" and \"B.H.U Kot-Diji\" look the same to a person, but not to Excel, Power BI or DHIS2.\n\nA facility master list fixes this:\n– one permanent code for every BHU, RHC and dispensary\n– one agreed spelling of names, tehsils and districts\n– a record of openings, closures, upgrades and renames\n– one dated version that every team uses\n\nThen match every dataset on the code, never on the name.\n\nDoes your programme maintain a single facility master list?",
+    "hashtags": [
+      "HealthMIS",
+      "DataQuality",
+      "DHIS2",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: One facility master list prevents most matching errors. One code per facility, same spelling, track changes, share one version."
+  },
+  {
+    "topic": "Nutrition Programme Data",
+    "headline": "In nutrition data, defaulters tell you more than admissions.",
+    "accent": "defaulters tell you more",
+    "points": [
+      {
+        "title": "Track exits",
+        "text": "Cured, defaulted, died and non-response, every month."
+      },
+      {
+        "title": "Watch defaulter rates",
+        "text": "A rising rate signals access or follow-up problems."
+      },
+      {
+        "title": "Look by site",
+        "text": "A few sites often account for most defaulters."
+      },
+      {
+        "title": "Act early",
+        "text": "Share defaulter lists with outreach staff weekly."
+      }
+    ],
+    "sticky": "Admissions show reach. Exits show results.",
+    "pointer": "Review exit outcomes by site every month",
+    "caption": "In community nutrition programmes, admission numbers get the attention. Exit outcomes tell the real story.\n\nA site with high admissions and a rising defaulter rate is losing children before treatment is complete.\n\nWhat to track every month:\n– exits by outcome: cured, defaulted, died, non-response\n– the defaulter rate trend for each site\n– which few sites account for most defaulters\n– defaulter lists shared with outreach staff every week, so follow-up happens while it can still help\n\nWhat has worked in your programme to reduce defaulters?",
+    "hashtags": [
+      "Nutrition",
+      "HealthMIS",
+      "ChildHealth",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: In nutrition data, defaulters tell you more than admissions. Track exits, watch defaulter rates, look by site, act early."
+  },
+  {
+    "topic": "Immunisation Data",
+    "headline": "Dropout rates show where immunisation follow-up breaks down.",
+    "accent": "Dropout rates",
+    "points": [
+      {
+        "title": "Penta1 to Penta3",
+        "text": "Children who start but don't complete the series."
+      },
+      {
+        "title": "Calculate by UC",
+        "text": "District averages hide the union councils that need help."
+      },
+      {
+        "title": "Above 10% is a signal",
+        "text": "Commonly used as a flag for follow-up problems."
+      },
+      {
+        "title": "Link to defaulter lists",
+        "text": "Use the numbers to trace and reach missed children."
+      }
+    ],
+    "sticky": "Starting is access. Finishing is follow-up.",
+    "pointer": "Review dropout rates by union council every month",
+    "caption": "Coverage tells you how many children were vaccinated. Dropout rates tell you where follow-up is breaking down.\n\nThe Penta1 to Penta3 dropout rate shows the share of children who started the series but didn't complete it.\n\nHow to use it:\n– calculate it by union council, not only by district\n– treat a rate above 10% as a common signal of follow-up problems\n– check it alongside data quality; reporting gaps can look like dropouts\n– link it to defaulter tracing so missed children are actually reached\n\nDoes your district review dropout rates by union council?",
+    "hashtags": [
+      "Immunization",
+      "HealthMIS",
+      "PrimaryHealthCare",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: Dropout rates show where immunisation follow-up breaks down. Penta1 to Penta3, by union council, above 10% is a signal, link to defaulter lists."
+  },
+  {
+    "topic": "Supervision · Data Verification",
+    "headline": "Verify a few facility reports against registers every month.",
+    "accent": "against registers",
+    "points": [
+      {
+        "title": "Pick a small sample",
+        "text": "A few facilities and two or three indicators each month."
+      },
+      {
+        "title": "Recount from registers",
+        "text": "Compare the register count with the reported figure."
+      },
+      {
+        "title": "Record the gap",
+        "text": "Note over-reporting and under-reporting separately."
+      },
+      {
+        "title": "Give feedback",
+        "text": "Share results with the facility the same visit."
+      }
+    ],
+    "sticky": "What gets checked gets counted right.",
+    "pointer": "Make register checks part of every supervision visit",
+    "caption": "Reported figures are only as good as the registers behind them.\n\nA simple monthly check during supervision visits builds trust in the data:\n– choose a small sample of facilities and two or three key indicators\n– recount the figure directly from the register\n– record whether the report was higher or lower than the register\n– share the result with facility staff during the same visit\n\nOver time, facilities that know their reports will be checked report more carefully.\n\nDoes your programme verify reported data against registers?",
+    "hashtags": [
+      "DataQuality",
+      "Supervision",
+      "HealthMIS",
+      "Pakistan"
+    ],
+    "alt": "Data Tip: Verify a few facility reports against registers every month. Small sample, recount, record the gap, give feedback."
   }
 ]
