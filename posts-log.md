@@ -25,3 +25,4 @@ Each published post is listed here so topics and studies are never repeated.
 | 2026-12-29 | Data Tip | 11 | XLOOKUP removes most of the headaches of VLOOKUP. | — | images/2026-12-29-data-tip-11.png |
 | 2026-12-30 | Data Tip | 12 | Choose the chart for the question, not for the looks. | — | images/2026-12-30-data-tip-12.png |
 | 2026-12-31 | Data Tip | 13 | Patient registers at a BHU deserve the same privacy as the patient. | — | images/2026-12-31-data-tip-13.png |
+| 2027-01-01 | Research Brief | 09 | Most Pakistani health facilities lack essential newborn care guidelines | Ariff et al., The Lancet. Global Health · Dec 2026 · data 2014–2021 (PMID 43211665) | images/2027-01-01-research-brief-09.png |
